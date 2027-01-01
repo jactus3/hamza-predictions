@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:50:49.684Z",
+  "generatedAt": "2027-01-01T14:16:47.562Z",
   "sources": {
     "الدوري الإنجليزي": {
       "ok": true,
@@ -45,7 +45,7 @@
     },
     "الدرجة الأولى الإنجليزية (Championship)": {
       "ok": true,
-      "fixtures": 12,
+      "fixtures": 11,
       "teams": 24,
       "partial": false
     },
@@ -75,7 +75,7 @@
     },
     "دوري روشن السعودي": {
       "ok": true,
-      "fixtures": 12,
+      "fixtures": 10,
       "teams": 18,
       "partial": false
     },
@@ -122,7 +122,7 @@
     "الدوري المكسيكي": {
       "ok": true,
       "fixtures": 3,
-      "teams": 0,
+      "teams": 18,
       "partial": false
     },
     "الدوري الياباني": {
@@ -140,96 +140,6 @@
   },
   "matches": [
     {
-      "id": 562059,
-      "teamA": "Wolverhampton Wanderers FC",
-      "teamB": "Millwall FC",
-      "venue": "away",
-      "league": "الدرجة الأولى الإنجليزية (Championship)",
-      "country": "إنجلترا",
-      "day": "الجمعة",
-      "time": "15:30",
-      "kickoffISO": "2027-01-01T12:30:00Z",
-      "prob": 42,
-      "probs": {
-        "home": 33,
-        "draw": 25,
-        "away": 42
-      },
-      "homeTeam": "Millwall FC",
-      "awayTeam": "Wolverhampton Wanderers FC",
-      "xg": {
-        "home": 1.34,
-        "away": 1.54
-      },
-      "confidence": "high",
-      "analysis": {
-        "form": "Millwall FC: المركز 16 من 24، 30 نقطة في 24 مباراة، آخر 5 مباريات: فوز · فوز · تعادل · تعادل · تعادل. Wolverhampton Wanderers FC: المركز 3 من 24، 44 نقطة في 24 مباراة، آخر 5 مباريات: تعادل · تعادل · خسارة · تعادل · فوز.",
-        "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Millwall FC 1.3 – 1.5 Wolverhampton Wanderers FC. احتمال فوز Millwall FC 33% · تعادل 25% · فوز Wolverhampton Wanderers FC 42%.",
-        "news": null
-      }
-    },
-    {
-      "id": "espn-401900845",
-      "teamA": "Abha",
-      "teamB": "Al Fateh",
-      "venue": "home",
-      "league": "دوري روشن السعودي",
-      "country": "السعودية",
-      "day": "الجمعة",
-      "time": "15:50",
-      "kickoffISO": "2027-01-01T12:50:00.000Z",
-      "prob": 37,
-      "probs": {
-        "home": 37,
-        "draw": 28,
-        "away": 35
-      },
-      "homeTeam": "Abha",
-      "awayTeam": "Al Fateh",
-      "xg": {
-        "home": 1.15,
-        "away": 1.11
-      },
-      "confidence": "high",
-      "analysis": {
-        "form": "Abha: المركز 18 من 18، 5 نقاط في 16 مباراة. Al Fateh: المركز 17 من 18، 9 نقاط في 16 مباراة.",
-        "side": "Abha على أرضه: سجّل 4 واستقبل 8 في 8 مباريات. Al Fateh خارج أرضه: سجّل 8 واستقبل 17 في 8 مباريات.",
-        "goals": "الأهداف المتوقعة: Abha 1.1 – 1.1 Al Fateh. احتمال فوز Abha 37% · تعادل 28% · فوز Al Fateh 35%.",
-        "news": null
-      }
-    },
-    {
-      "id": "espn-401900838",
-      "teamA": "Al Ahli",
-      "teamB": "Neom SC",
-      "venue": "away",
-      "league": "دوري روشن السعودي",
-      "country": "السعودية",
-      "day": "الجمعة",
-      "time": "17:00",
-      "kickoffISO": "2027-01-01T14:00:00.000Z",
-      "prob": 56,
-      "probs": {
-        "home": 21,
-        "draw": 23,
-        "away": 56
-      },
-      "homeTeam": "Neom SC",
-      "awayTeam": "Al Ahli",
-      "xg": {
-        "home": 1.05,
-        "away": 1.84
-      },
-      "confidence": "high",
-      "analysis": {
-        "form": "Neom SC: المركز 8 من 18، 23 نقطة في 16 مباراة. Al Ahli: المركز 4 من 18، 34 نقطة في 16 مباراة.",
-        "side": "Neom SC على أرضه: سجّل 12 واستقبل 9 في 8 مباريات. Al Ahli خارج أرضه: سجّل 13 واستقبل 18 في 8 مباريات.",
-        "goals": "الأهداف المتوقعة: Neom SC 1.1 – 1.8 Al Ahli. احتمال فوز Neom SC 21% · تعادل 23% · فوز Al Ahli 56%.",
-        "news": null
-      }
-    },
-    {
       "id": 562049,
       "teamA": "Middlesbrough FC",
       "teamB": "Preston North End FC",
@@ -239,24 +149,24 @@
       "day": "الجمعة",
       "time": "18:00",
       "kickoffISO": "2027-01-01T15:00:00Z",
-      "prob": 68,
+      "prob": 64,
       "probs": {
-        "home": 68,
-        "draw": 19,
-        "away": 13
+        "home": 64,
+        "draw": 20,
+        "away": 16
       },
       "homeTeam": "Middlesbrough FC",
       "awayTeam": "Preston North End FC",
       "xg": {
-        "home": 2.26,
-        "away": 0.89
+        "home": 2.09,
+        "away": 0.93
       },
       "confidence": "high",
       "analysis": {
         "form": "Middlesbrough FC: المركز 1 من 24، 48 نقطة في 24 مباراة، آخر 5 مباريات: فوز · خسارة · فوز · فوز · فوز. Preston North End FC: المركز 24 من 24، 19 نقطة في 24 مباراة، آخر 5 مباريات: فوز · تعادل · تعادل · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Middlesbrough FC 2.3 – 0.9 Preston North End FC. احتمال فوز Middlesbrough FC 68% · تعادل 19% · فوز Preston North End FC 13%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Middlesbrough FC 2.1 – 0.9 Preston North End FC. احتمال فوز Middlesbrough FC 64% · تعادل 20% · فوز Preston North End FC 16%.",
+        "news": "Middlesbrough FC: ⚠️ Middlesbrough vs Preston injury news: 2 big setbacks | ⚠️ Middlesbrough vs Preston North End Kick-off Time, TV Channel, Form, H2H & Injuries | EFL Championship | ⚠️ Middlesbrough injury boost and two attacking changes for Bolton Championship clash"
       }
     },
     {
@@ -269,24 +179,24 @@
       "day": "الجمعة",
       "time": "18:00",
       "kickoffISO": "2027-01-01T15:00:00Z",
-      "prob": 59,
+      "prob": 60,
       "probs": {
-        "home": 59,
+        "home": 60,
         "draw": 19,
-        "away": 22
+        "away": 21
       },
       "homeTeam": "Southampton FC",
       "awayTeam": "Cardiff City FC",
       "xg": {
-        "home": 2.4,
-        "away": 1.45
+        "home": 2.41,
+        "away": 1.4
       },
       "confidence": "high",
       "analysis": {
         "form": "Southampton FC: المركز 10 من 24، 35 نقطة في 24 مباراة، آخر 5 مباريات: خسارة · خسارة · فوز · خسارة · تعادل. Cardiff City FC: المركز 15 من 24، 31 نقطة في 24 مباراة، آخر 5 مباريات: فوز · خسارة · فوز · فوز · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Southampton FC 2.4 – 1.4 Cardiff City FC. احتمال فوز Southampton FC 59% · تعادل 19% · فوز Cardiff City FC 22%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Southampton FC 2.4 – 1.4 Cardiff City FC. احتمال فوز Southampton FC 60% · تعادل 19% · فوز Cardiff City FC 21%.",
+        "news": "Southampton FC: ⚠️ Southampton vs Cardiff injury news: 4 big setbacks\nCardiff City FC: ⚠️ Southampton vs Cardiff injury news: 4 big setbacks | ⚠️ Harri Wilde recalled by Cardiff from Ospreys loan amid fly-half injuries"
       }
     },
     {
@@ -329,24 +239,24 @@
       "day": "الجمعة",
       "time": "18:00",
       "kickoffISO": "2027-01-01T15:00:00Z",
-      "prob": 39,
+      "prob": 38,
       "probs": {
-        "home": 35,
-        "draw": 26,
-        "away": 39
+        "home": 34,
+        "draw": 28,
+        "away": 38
       },
       "homeTeam": "Derby County FC",
       "awayTeam": "Blackburn Rovers FC",
       "xg": {
-        "home": 1.24,
-        "away": 1.34
+        "home": 1.19,
+        "away": 1.27
       },
       "confidence": "high",
       "analysis": {
         "form": "Derby County FC: المركز 21 من 24، 21 نقطة في 24 مباراة، آخر 5 مباريات: تعادل · تعادل · تعادل · فوز · فوز. Blackburn Rovers FC: المركز 14 من 24، 32 نقطة في 24 مباراة، آخر 5 مباريات: فوز · خسارة · خسارة · خسارة · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Derby County FC 1.2 – 1.3 Blackburn Rovers FC. احتمال فوز Derby County FC 35% · تعادل 26% · فوز Blackburn Rovers FC 39%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Derby County FC 1.2 – 1.3 Blackburn Rovers FC. احتمال فوز Derby County FC 34% · تعادل 28% · فوز Blackburn Rovers FC 38%.",
+        "news": "Derby County FC: ⚠️ Derby County man to miss Blackburn Rovers clash, ruled out for two weeks | ⚠️ Blackburn Rovers man to be assessed ahead of Derby County clash amid fresh injury worry | ⚠️ Derby County's injury list in full and the status of all 12 players\nBlackburn Rovers FC: ⚠️ Derby vs Blackburn injury news: 2 big setbacks | ⚠️ Blackburn's Carter doubtful for Derby as Cantwell returns and Gudjohnsen heads into 2027 | ⚠️ Wrexham host Blackburn with Cantwell banned and Gudjohnsen on 11 league goals"
       }
     },
     {
@@ -359,24 +269,24 @@
       "day": "الجمعة",
       "time": "18:00",
       "kickoffISO": "2027-01-01T15:00:00Z",
-      "prob": 58,
+      "prob": 56,
       "probs": {
-        "home": 58,
-        "draw": 22,
-        "away": 20
+        "home": 56,
+        "draw": 23,
+        "away": 21
       },
       "homeTeam": "Birmingham City FC",
       "awayTeam": "Portsmouth FC",
       "xg": {
-        "home": 1.84,
-        "away": 0.97
+        "home": 1.73,
+        "away": 0.95
       },
       "confidence": "high",
       "analysis": {
         "form": "Birmingham City FC: المركز 5 من 24، 39 نقطة في 24 مباراة، آخر 5 مباريات: خسارة · فوز · خسارة · فوز · تعادل. Portsmouth FC: المركز 17 من 24، 30 نقطة في 24 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · خسارة · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Birmingham City FC 1.8 – 1.0 Portsmouth FC. احتمال فوز Birmingham City FC 58% · تعادل 22% · فوز Portsmouth FC 20%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Birmingham City FC 1.7 – 1.0 Portsmouth FC. احتمال فوز Birmingham City FC 56% · تعادل 23% · فوز Portsmouth FC 21%.",
+        "news": "Birmingham City FC: ⚠️ Birmingham vs Portsmouth injury news: 3 big setbacks | ⚠️ Birmingham v Pompey: Early team & injury news as 13 out and 3 doubts for NYD contest | ⚠️ Chelsea starlet starts for Pompey at Birmingham as injured winger returns to group\nPortsmouth FC: ⚠️ Birmingham vs Portsmouth injury news: 3 big setbacks | ⚠️ ‘A tough one to take’: Portsmouth boss reeling from fresh injury blow to hit paper-thin squad | ⚠️ ‘Had those conversations’: Portsmouth boss’ performance chief talks amid challenge of ending injury woes"
       }
     },
     {
@@ -389,24 +299,24 @@
       "day": "الجمعة",
       "time": "18:00",
       "kickoffISO": "2027-01-01T15:00:00Z",
-      "prob": 44,
+      "prob": 41,
       "probs": {
-        "home": 44,
-        "draw": 27,
-        "away": 29
+        "home": 41,
+        "draw": 28,
+        "away": 31
       },
       "homeTeam": "West Bromwich Albion FC",
       "awayTeam": "Stoke City FC",
       "xg": {
-        "home": 1.34,
-        "away": 1.04
+        "home": 1.26,
+        "away": 1.05
       },
       "confidence": "high",
       "analysis": {
         "form": "West Bromwich Albion FC: المركز 4 من 24، 43 نقطة في 24 مباراة، آخر 5 مباريات: خسارة · تعادل · فوز · خسارة · تعادل. Stoke City FC: المركز 2 من 24، 45 نقطة في 24 مباراة، آخر 5 مباريات: فوز · خسارة · تعادل · فوز · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: West Bromwich Albion FC 1.3 – 1.0 Stoke City FC. احتمال فوز West Bromwich Albion FC 44% · تعادل 27% · فوز Stoke City FC 29%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: West Bromwich Albion FC 1.3 – 1.1 Stoke City FC. احتمال فوز West Bromwich Albion FC 41% · تعادل 28% · فوز Stoke City FC 31%.",
+        "news": "West Bromwich Albion FC: ⚠️ Ollie Bostock: West Bromwich Albion recall defender amid injury crisis | ⚠️ West Brom vs Stoke Kick-off Time, TV Channel, Form, H2H & Injuries | EFL Championship | ⚠️ James Morrison’s triple West Brom injury update which could take absentees to eleven\nStoke City FC: ⚠️ West Brom vs Stoke Kick-off Time, TV Channel, Form, H2H & Injuries | EFL Championship"
       }
     },
     {
@@ -419,24 +329,24 @@
       "day": "الجمعة",
       "time": "18:00",
       "kickoffISO": "2027-01-01T15:00:00Z",
-      "prob": 69,
+      "prob": 68,
       "probs": {
-        "home": 69,
-        "draw": 18,
+        "home": 68,
+        "draw": 19,
         "away": 13
       },
       "homeTeam": "Norwich City FC",
       "awayTeam": "Lincoln City FC",
       "xg": {
-        "home": 2.3,
-        "away": 0.87
+        "home": 2.24,
+        "away": 0.88
       },
       "confidence": "high",
       "analysis": {
         "form": "Norwich City FC: المركز 8 من 24، 36 نقطة في 24 مباراة، آخر 5 مباريات: فوز · تعادل · فوز · تعادل · تعادل. Lincoln City FC: المركز 20 من 24، 22 نقطة في 24 مباراة، آخر 5 مباريات: خسارة · تعادل · تعادل · تعادل · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Norwich City FC 2.3 – 0.9 Lincoln City FC. احتمال فوز Norwich City FC 69% · تعادل 18% · فوز Lincoln City FC 13%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Norwich City FC 2.2 – 0.9 Lincoln City FC. احتمال فوز Norwich City FC 68% · تعادل 19% · فوز Lincoln City FC 13%.",
+        "news": "Norwich City FC: ⚠️ Norwich vs Lincoln injury news: 3 big setbacks"
       }
     },
     {
@@ -449,24 +359,24 @@
       "day": "الجمعة",
       "time": "18:00",
       "kickoffISO": "2027-01-01T15:00:00Z",
-      "prob": 58,
+      "prob": 57,
       "probs": {
-        "home": 58,
+        "home": 57,
         "draw": 24,
-        "away": 18
+        "away": 19
       },
       "homeTeam": "Swansea City AFC",
       "awayTeam": "Charlton Athletic FC",
       "xg": {
-        "home": 1.77,
+        "home": 1.69,
         "away": 0.88
       },
       "confidence": "high",
       "analysis": {
         "form": "Swansea City AFC: المركز 7 من 24، 37 نقطة في 24 مباراة، آخر 5 مباريات: تعادل · تعادل · تعادل · تعادل · خسارة. Charlton Athletic FC: المركز 18 من 24، 28 نقطة في 24 مباراة، آخر 5 مباريات: خسارة · فوز · تعادل · تعادل · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Swansea City AFC 1.8 – 0.9 Charlton Athletic FC. احتمال فوز Swansea City AFC 58% · تعادل 24% · فوز Charlton Athletic FC 18%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Swansea City AFC 1.7 – 0.9 Charlton Athletic FC. احتمال فوز Swansea City AFC 57% · تعادل 24% · فوز Charlton Athletic FC 19%.",
+        "news": "Swansea City AFC: ⚠️ Swansea vs Charlton injury news: 3 big setbacks | ⚠️ Swansea vs Charlton Athletic Kick-off Time, TV Channel, Form, H2H & Injuries | EFL Championship | ⚠️ Eight Swansea City players set to miss Charlton clash as Leo Walta update given\nCharlton Athletic FC: ⚠️ Swansea vs Charlton injury news: 3 big setbacks | ⚠️ Swansea vs Charlton Athletic Kick-off Time, TV Channel, Form, H2H & Injuries | EFL Championship"
       }
     },
     {
@@ -488,15 +398,15 @@
       "homeTeam": "Wrexham AFC",
       "awayTeam": "Bolton Wanderers FC",
       "xg": {
-        "home": 1.72,
-        "away": 1.08
+        "home": 1.7,
+        "away": 1.07
       },
       "confidence": "high",
       "analysis": {
         "form": "Wrexham AFC: المركز 11 من 24، 35 نقطة في 24 مباراة، آخر 5 مباريات: خسارة · فوز · فوز · خسارة · فوز. Bolton Wanderers FC: المركز 13 من 24، 33 نقطة في 24 مباراة، آخر 5 مباريات: خسارة · فوز · خسارة · فوز · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
         "goals": "الأهداف المتوقعة: Wrexham AFC 1.7 – 1.1 Bolton Wanderers FC. احتمال فوز Wrexham AFC 52% · تعادل 24% · فوز Bolton Wanderers FC 24%.",
-        "news": null
+        "news": "Wrexham AFC: ⚠️ Wrexham host Blackburn with Cantwell banned and Gudjohnsen on 11 league goals\nBolton Wanderers FC: ⚠️ Bolton's Luca Stephenson a doubt for Wrexham after hamstring injury in 3-2 Middlesbrough loss"
       }
     },
     {
@@ -509,24 +419,24 @@
       "day": "الجمعة",
       "time": "18:00",
       "kickoffISO": "2027-01-01T15:00:00Z",
-      "prob": 63,
+      "prob": 60,
       "probs": {
-        "home": 17,
-        "draw": 20,
-        "away": 63
+        "home": 19,
+        "draw": 21,
+        "away": 60
       },
       "homeTeam": "Bristol City FC",
       "awayTeam": "West Ham United FC",
       "xg": {
-        "home": 0.97,
-        "away": 2.08
+        "home": 0.98,
+        "away": 1.93
       },
       "confidence": "high",
       "analysis": {
         "form": "Bristol City FC: المركز 23 من 24، 20 نقطة في 24 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · خسارة · خسارة. West Ham United FC: المركز 6 من 24، 38 نقطة في 24 مباراة، آخر 5 مباريات: فوز · تعادل · فوز · فوز · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Bristol City FC 1.0 – 2.1 West Ham United FC. احتمال فوز Bristol City FC 17% · تعادل 20% · فوز West Ham United FC 63%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Bristol City FC 1.0 – 1.9 West Ham United FC. احتمال فوز Bristol City FC 19% · تعادل 21% · فوز West Ham United FC 60%.",
+        "news": "Bristol City FC: ⚠️ Bristol City player emerges as injury doubt for West Ham clash | ⚠️ Bristol City vs West Ham injury news: 2 big setbacks\nWest Ham United FC: ⚠️ West Ham Injury Update: Jarrod Bowen and Three Others to Miss Bristol City Trip | ⚠️ Bristol City vs West Ham injury news: 2 big setbacks | ⚠️ West Ham Injury News: Scott Parker Expects 7 Injured Players to Miss Southampton"
       }
     },
     {
@@ -539,24 +449,24 @@
       "day": "الجمعة",
       "time": "19:30",
       "kickoffISO": "2027-01-01T16:30:00.000Z",
-      "prob": 44,
+      "prob": 45,
       "probs": {
-        "home": 32,
+        "home": 31,
         "draw": 24,
-        "away": 44
+        "away": 45
       },
       "homeTeam": "Al Nassr",
       "awayTeam": "Al Hilal",
       "xg": {
-        "home": 1.37,
-        "away": 1.65
+        "home": 1.29,
+        "away": 1.61
       },
       "confidence": "high",
       "analysis": {
         "form": "Al Nassr: المركز 2 من 18، 40 نقطة في 16 مباراة. Al Hilal: المركز 1 من 18، 43 نقطة في 16 مباراة.",
         "side": "Al Nassr على أرضه: سجّل 19 واستقبل 6 في 8 مباريات. Al Hilal خارج أرضه: سجّل 28 واستقبل 6 في 8 مباريات.",
-        "goals": "الأهداف المتوقعة: Al Nassr 1.4 – 1.6 Al Hilal. احتمال فوز Al Nassr 32% · تعادل 24% · فوز Al Hilal 44%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Al Nassr 1.3 – 1.6 Al Hilal. احتمال فوز Al Nassr 31% · تعادل 24% · فوز Al Hilal 45%.",
+        "news": "Al Nassr: ⚠️ Al Nassr FC name only 7 foreign players for Al Hilal derby as 3 miss out injured | ⚠️ Al Nassr FC vs Al Hilal Kick-off Time, TV Channel, Form, H2H & Injuries | Saudi Pro League | ⚠️ Al Nassr vs Al Hilal Preview, prediction, injury news & lineups | Saudi Pro League 2026-27\nAl Hilal: ⚠️ Al Nassr FC name only 7 foreign players for Al Hilal derby as 3 miss out injured | ⚠️ Al Nassr FC vs Al Hilal Kick-off Time, TV Channel, Form, H2H & Injuries | Saudi Pro League | ⚠️ Al Nassr vs Al Hilal Preview, prediction, injury news & lineups | Saudi Pro League 2026-27"
       }
     },
     {
@@ -569,24 +479,24 @@
       "day": "الجمعة",
       "time": "20:30",
       "kickoffISO": "2027-01-01T17:30:00Z",
-      "prob": 45,
+      "prob": 48,
       "probs": {
-        "home": 31,
+        "home": 28,
         "draw": 24,
-        "away": 45
+        "away": 48
       },
       "homeTeam": "Burnley FC",
       "awayTeam": "Sheffield United FC",
       "xg": {
-        "home": 1.32,
-        "away": 1.63
+        "home": 1.23,
+        "away": 1.69
       },
       "confidence": "high",
       "analysis": {
         "form": "Burnley FC: المركز 22 من 24، 20 نقطة في 24 مباراة، آخر 5 مباريات: فوز · خسارة · تعادل · خسارة · تعادل. Sheffield United FC: المركز 9 من 24، 36 نقطة في 24 مباراة، آخر 5 مباريات: تعادل · فوز · خسارة · فوز · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Burnley FC 1.3 – 1.6 Sheffield United FC. احتمال فوز Burnley FC 31% · تعادل 24% · فوز Sheffield United FC 45%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Burnley FC 1.2 – 1.7 Sheffield United FC. احتمال فوز Burnley FC 28% · تعادل 24% · فوز Sheffield United FC 48%.",
+        "news": "Burnley FC: ⚠️ Burnley v Sheffield United team news: 16 players ruled out and 6 fitness doubts | ⚠️ SUFC News: Blades given Burnley boost as captain ruled out amid Vardy uncertainty"
       }
     },
     {
@@ -599,24 +509,24 @@
       "day": "الجمعة",
       "time": "23:00",
       "kickoffISO": "2027-01-01T20:00:00Z",
-      "prob": 57,
+      "prob": 56,
       "probs": {
-        "home": 57,
-        "draw": 25,
+        "home": 56,
+        "draw": 26,
         "away": 18
       },
       "homeTeam": "Leeds United FC",
       "awayTeam": "Everton FC",
       "xg": {
-        "home": 1.59,
-        "away": 0.78
+        "home": 1.54,
+        "away": 0.74
       },
       "confidence": "high",
       "analysis": {
         "form": "Leeds United FC: المركز 5 من 20، 30 نقطة في 18 مباراة، آخر 5 مباريات: فوز · خسارة · فوز · تعادل · فوز. Everton FC: المركز 14 من 20، 19 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · خسارة · خسارة · خسارة · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Leeds United FC 1.6 – 0.8 Everton FC. احتمال فوز Leeds United FC 57% · تعادل 25% · فوز Everton FC 18%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Leeds United FC 1.5 – 0.7 Everton FC. احتمال فوز Leeds United FC 56% · تعادل 26% · فوز Everton FC 18%.",
+        "news": "Leeds United FC: ⚠️ Team News: Leeds United vs. Everton injury, suspension list, predicted XIs | ⚠️ Leeds United & Everton injury news with 3 out as key men return amid Noah Okafor ‘question mark’ | ⚠️ Leeds United vs Everton Preview, prediction, injury news & lineups | Premier League 2026-27\nEverton FC: ⚠️ Why isn’t Mateo Kovacic playing for Manchester City against Everton? Injury and possible transfer update | ⚠️ Team News: Leeds United vs. Everton injury, suspension list, predicted XIs | ⚠️ Everton Injury Update: Christian Norgaard Still Out as Moyes Enjoys Near-Clean Bill of Health Before Leeds"
       }
     },
     {
@@ -629,24 +539,24 @@
       "day": "السبت",
       "time": "14:30",
       "kickoffISO": "2027-01-02T11:30:00Z",
-      "prob": 43,
+      "prob": 45,
       "probs": {
-        "home": 43,
-        "draw": 27,
-        "away": 30
+        "home": 45,
+        "draw": 28,
+        "away": 27
       },
       "homeTeam": "Cagliari Calcio",
       "awayTeam": "Genoa CFC",
       "xg": {
-        "home": 1.29,
-        "away": 1.03
+        "home": 1.33,
+        "away": 0.98
       },
       "confidence": "high",
       "analysis": {
         "form": "Cagliari Calcio: المركز 13 من 20، 17 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · خسارة · خسارة. Genoa CFC: المركز 14 من 20، 17 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · خسارة · تعادل · خسارة · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Cagliari Calcio 1.3 – 1.0 Genoa CFC. احتمال فوز Cagliari Calcio 43% · تعادل 27% · فوز Genoa CFC 30%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Cagliari Calcio 1.3 – 1.0 Genoa CFC. احتمال فوز Cagliari Calcio 45% · تعادل 28% · فوز Genoa CFC 27%.",
+        "news": "Genoa CFC: ⚠️ Di Marzio: Genoa forward Junior Messias suffers moderate calf injury, expected out for two months | ⚠️ Genoa, calf injury for Messias: his condition updated"
       }
     },
     {
@@ -659,24 +569,24 @@
       "day": "السبت",
       "time": "15:30",
       "kickoffISO": "2027-01-02T12:30:00Z",
-      "prob": 70,
+      "prob": 74,
       "probs": {
-        "home": 70,
-        "draw": 17,
-        "away": 13
+        "home": 74,
+        "draw": 16,
+        "away": 10
       },
       "homeTeam": "Brighton & Hove Albion FC",
       "awayTeam": "Manchester United FC",
       "xg": {
-        "home": 2.38,
-        "away": 0.93
+        "home": 2.52,
+        "away": 0.83
       },
       "confidence": "high",
       "analysis": {
         "form": "Brighton & Hove Albion FC: المركز 3 من 20، 34 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · فوز · فوز · فوز · تعادل. Manchester United FC: المركز 15 من 20، 17 نقطة في 18 مباراة، آخر 5 مباريات: فوز · فوز · خسارة · خسارة · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Brighton & Hove Albion FC 2.4 – 0.9 Manchester United FC. احتمال فوز Brighton & Hove Albion FC 70% · تعادل 17% · فوز Manchester United FC 13%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Brighton & Hove Albion FC 2.5 – 0.8 Manchester United FC. احتمال فوز Brighton & Hove Albion FC 74% · تعادل 16% · فوز Manchester United FC 10%.",
+        "news": "Manchester United FC: ⚠️ Man United team news, injury updates vs. Sunderland | ⚠️ Amad Diallo's chances of leaving Man United have increased following long-term injury to Real Madrid attacker | ⚠️ Regis Le Bris Explains Why Sunderland Trio Missed Man United In Worrying Injury Update"
       }
     },
     {
@@ -698,15 +608,15 @@
       "homeTeam": "Dundee",
       "awayTeam": "Dundee United",
       "xg": {
-        "home": 1.36,
-        "away": 1.64
+        "home": 1.3,
+        "away": 1.56
       },
       "confidence": "high",
       "analysis": {
         "form": "Dundee: المركز 6 من 12، 23 نقطة في 21 مباراة. Dundee United: المركز 4 من 12، 29 نقطة في 20 مباراة.",
         "side": "Dundee على أرضه: سجّل 16 واستقبل 20 في 10 مباريات. Dundee United خارج أرضه: سجّل 17 واستقبل 14 في 10 مباريات.",
-        "goals": "الأهداف المتوقعة: Dundee 1.4 – 1.6 Dundee United. احتمال فوز Dundee 32% · تعادل 24% · فوز Dundee United 44%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Dundee 1.3 – 1.6 Dundee United. احتمال فوز Dundee 32% · تعادل 24% · فوز Dundee United 44%.",
+        "news": "Dundee: ⚠️ Zidane Iqbal: Dundee United pre-Celtic injury blow | ⚠️ Dundee get major Ryan Astley injury boost ahead of crucial double-header | ⚠️ Rangers v Dundee: 2 big injury updates before kick-off\nDundee United: ⚠️ Celtic player ratings vs Dundee United as 9/10 hero the saviour as injury fear creeps up ahead of Rangers | ⚠️ Zidane Iqbal: Dundee United pre-Celtic injury blow | ⚠️ Dundee United boss Goodwin: No fear against Celtic, Iqbal injury to be assessed"
       }
     },
     {
@@ -779,24 +689,24 @@
       "day": "السبت",
       "time": "17:00",
       "kickoffISO": "2027-01-02T14:00:00Z",
-      "prob": 58,
+      "prob": 59,
       "probs": {
-        "home": 58,
+        "home": 59,
         "draw": 22,
-        "away": 20
+        "away": 19
       },
       "homeTeam": "Torino FC",
       "awayTeam": "Venezia FC",
       "xg": {
-        "home": 1.88,
-        "away": 1.01
+        "home": 1.91,
+        "away": 0.99
       },
       "confidence": "high",
       "analysis": {
         "form": "Torino FC: المركز 11 من 20، 19 نقطة في 16 مباراة، آخر 5 مباريات: فوز · تعادل · تعادل · خسارة · خسارة. Venezia FC: المركز 19 من 20، 11 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · تعادل · فوز · تعادل · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Torino FC 1.9 – 1.0 Venezia FC. احتمال فوز Torino FC 58% · تعادل 22% · فوز Venezia FC 20%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Torino FC 1.9 – 1.0 Venezia FC. احتمال فوز Torino FC 59% · تعادل 22% · فوز Venezia FC 19%.",
+        "news": "Venezia FC: ⚠️ Torino vs Venezia lineups: Comuzzo back from ban, Bella-Kotchap in for suspended Juan Jesus"
       }
     },
     {
@@ -809,24 +719,24 @@
       "day": "السبت",
       "time": "17:00",
       "kickoffISO": "2027-01-02T14:00:00Z",
-      "prob": 58,
+      "prob": 54,
       "probs": {
-        "home": 21,
-        "draw": 21,
-        "away": 58
+        "home": 24,
+        "draw": 22,
+        "away": 54
       },
       "homeTeam": "ACF Fiorentina",
       "awayTeam": "SS Lazio",
       "xg": {
-        "home": 1.17,
-        "away": 2.07
+        "home": 1.22,
+        "away": 1.92
       },
       "confidence": "high",
       "analysis": {
         "form": "ACF Fiorentina: المركز 17 من 20، 12 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · خسارة · فوز · خسارة · خسارة. SS Lazio: المركز 1 من 20، 42 نقطة في 16 مباراة، آخر 5 مباريات: فوز · فوز · تعادل · فوز · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: ACF Fiorentina 1.2 – 2.1 SS Lazio. احتمال فوز ACF Fiorentina 21% · تعادل 21% · فوز SS Lazio 58%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: ACF Fiorentina 1.2 – 1.9 SS Lazio. احتمال فوز ACF Fiorentina 24% · تعادل 22% · فوز SS Lazio 54%.",
+        "news": "SS Lazio: ⚠️ Fiorentina vs Lazio: Gonçalves doubts grow, Fagioli in line to start for suspended Oulai | ⚠️ Vanoli confirms Pongracic return as Fiorentina host Lazio; Pedro and Joao Mario doubtful | ⚠️ Fiorentina boss Vanoli set to revive 3-5-2 vs Lazio with Pongracic back, Oulaï suspended"
       }
     },
     {
@@ -869,24 +779,24 @@
       "day": "السبت",
       "time": "18:00",
       "kickoffISO": "2027-01-02T15:00:00Z",
-      "prob": 72,
+      "prob": 71,
       "probs": {
-        "home": 72,
-        "draw": 16,
+        "home": 71,
+        "draw": 17,
         "away": 12
       },
       "homeTeam": "Brentford FC",
       "awayTeam": "Crystal Palace FC",
       "xg": {
-        "home": 2.47,
-        "away": 0.89
+        "home": 2.36,
+        "away": 0.85
       },
       "confidence": "high",
       "analysis": {
         "form": "Brentford FC: المركز 6 من 20، 29 نقطة في 18 مباراة، آخر 5 مباريات: فوز · تعادل · خسارة · فوز · تعادل. Crystal Palace FC: المركز 19 من 20، 13 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · تعادل · تعادل · فوز · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Brentford FC 2.5 – 0.9 Crystal Palace FC. احتمال فوز Brentford FC 72% · تعادل 16% · فوز Crystal Palace FC 12%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Brentford FC 2.4 – 0.9 Crystal Palace FC. احتمال فوز Brentford FC 71% · تعادل 17% · فوز Crystal Palace FC 12%.",
+        "news": "Brentford FC: ⚠️ Coventry City v Brentford team news: Andrews confirms Jensen injury | ⚠️ Brentford Team News and Predicted XI vs Coventry City: Mathias Jensen Suffers Hamstring Injury | ⚠️ Brentford's Sepp van den Berg: injury recovery was 'mentally a rollercoaster'\nCrystal Palace FC: ⚠️ Crystal Palace Injury Update: Jean-Philippe Mateta Remains Out as Frank's Injury List Tests Palace | ⚠️ Team News: Crystal Palace vs. Bournemouth injury, suspension list, predicted XIs | ⚠️ Crystal Palace Injury News: Jean-Philippe Mateta Still Out as Thomas Frank Prepares for Bournemouth"
       }
     },
     {
@@ -899,24 +809,24 @@
       "day": "السبت",
       "time": "18:00",
       "kickoffISO": "2027-01-02T15:00:00Z",
-      "prob": 83,
+      "prob": 82,
       "probs": {
-        "home": 83,
+        "home": 82,
         "draw": 12,
-        "away": 5
+        "away": 6
       },
       "homeTeam": "Arsenal FC",
       "awayTeam": "Ipswich Town FC",
       "xg": {
-        "home": 2.77,
-        "away": 0.58
+        "home": 2.64,
+        "away": 0.55
       },
       "confidence": "high",
       "analysis": {
         "form": "Arsenal FC: المركز 1 من 20، 41 نقطة في 18 مباراة، آخر 5 مباريات: فوز · تعادل · فوز · فوز · تعادل. Ipswich Town FC: المركز 20 من 20، 13 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Arsenal FC 2.8 – 0.6 Ipswich Town FC. احتمال فوز Arsenal FC 83% · تعادل 12% · فوز Ipswich Town FC 5%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Arsenal FC 2.6 – 0.6 Ipswich Town FC. احتمال فوز Arsenal FC 82% · تعادل 12% · فوز Ipswich Town FC 6%.",
+        "news": "Arsenal FC: ⚠️ Arsenal History: Arsene Wenger turns to the injured Kim Kallstrom on deadline day | ⚠️ Arsenal get Bukayo Saka injury boost that could force brutal Max Dowman decision | ⚠️ Arsenal injury boost confirmed in training pictures before Fulham clash\nIpswich Town FC: ⚠️ Arsenal vs Ipswich Town preview: Injuries, suspensions, and predicted lineups | ⚠️ Predicted Chelsea Line-Up vs Ipswich Town: Xabi Alonso Opts For False Nine Amid Joao Pedro Injury Concerns | ⚠️ Team News: Ipswich Town vs. Chelsea injury, suspension list, predicted XIs"
       }
     },
     {
@@ -938,15 +848,15 @@
       "homeTeam": "Sunderland AFC",
       "awayTeam": "Hull City AFC",
       "xg": {
-        "home": 1.18,
-        "away": 1.08
+        "home": 1.12,
+        "away": 1.03
       },
       "confidence": "high",
       "analysis": {
         "form": "Sunderland AFC: المركز 16 من 20، 17 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · فوز · تعادل · تعادل · فوز. Hull City AFC: المركز 11 من 20، 25 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · فوز · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Sunderland AFC 1.2 – 1.1 Hull City AFC. احتمال فوز Sunderland AFC 38% · تعادل 29% · فوز Hull City AFC 33%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Sunderland AFC 1.1 – 1.0 Hull City AFC. احتمال فوز Sunderland AFC 38% · تعادل 29% · فوز Hull City AFC 33%.",
+        "news": "Sunderland AFC: ⚠️ Le Bris hopeful of Sunderland injury boosts against Hull | ⚠️ Sunderland director: January priorities identified, but injury returns come first | ⚠️ Regis Le Bris Explains Why Sunderland Trio Missed Man United In Worrying Injury Update\nHull City AFC: ⚠️ Hull City set for double injury boost ahead of Sunderland visit | ⚠️ Hull City: News, Scores, Stats, Headlines, Injury Updates & More | ⚠️ Hull City record signing Nobel Mendy ruled out four weeks with hamstring injury"
       }
     },
     {
@@ -959,24 +869,24 @@
       "day": "السبت",
       "time": "18:00",
       "kickoffISO": "2027-01-02T15:00:00Z",
-      "prob": 75,
+      "prob": 74,
       "probs": {
-        "home": 75,
-        "draw": 15,
+        "home": 74,
+        "draw": 16,
         "away": 10
       },
       "homeTeam": "Liverpool FC",
       "awayTeam": "Coventry City FC",
       "xg": {
-        "home": 2.58,
-        "away": 0.85
+        "home": 2.46,
+        "away": 0.81
       },
       "confidence": "high",
       "analysis": {
         "form": "Liverpool FC: المركز 4 من 20، 33 نقطة في 18 مباراة، آخر 5 مباريات: فوز · تعادل · فوز · تعادل · خسارة. Coventry City FC: المركز 17 من 20، 16 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · خسارة · تعادل · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Liverpool FC 2.6 – 0.9 Coventry City FC. احتمال فوز Liverpool FC 75% · تعادل 15% · فوز Coventry City FC 10%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Liverpool FC 2.5 – 0.8 Coventry City FC. احتمال فوز Liverpool FC 74% · تعادل 16% · فوز Coventry City FC 10%.",
+        "news": "Liverpool FC: ⚠️ Liverpool head coach Andoni Iraola allays fears over Bradley Barcola injury | ⚠️ Liverpool injury latest: Bradley Barcola, Virgil van Dijk and more | ⚠️ Liverpool FC: News, Scores, Stats, Headlines, Injury Updates & More\nCoventry City FC: ⚠️ Dominik Szoboszlai should get new Liverpool role vs Coventry City as injury and illness wreak havoc | ⚠️ Coventry City v Brentford team news: Andrews confirms Jensen injury | ⚠️ Preview: Liverpool predicted lineup vs. Coventry City: Andoni Iraola makes change as suspended defender returns"
       }
     },
     {
@@ -989,24 +899,24 @@
       "day": "السبت",
       "time": "18:00",
       "kickoffISO": "2027-01-02T15:00:00Z",
-      "prob": 49,
+      "prob": 48,
       "probs": {
-        "home": 49,
-        "draw": 27,
+        "home": 48,
+        "draw": 28,
         "away": 24
       },
       "homeTeam": "Nottingham Forest FC",
       "awayTeam": "Fulham FC",
       "xg": {
-        "home": 1.44,
-        "away": 0.92
+        "home": 1.38,
+        "away": 0.88
       },
       "confidence": "high",
       "analysis": {
         "form": "Nottingham Forest FC: المركز 13 من 20، 19 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · خسارة · فوز · تعادل · تعادل. Fulham FC: المركز 18 من 20، 13 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · خسارة · خسارة · خسارة · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Nottingham Forest FC 1.4 – 0.9 Fulham FC. احتمال فوز Nottingham Forest FC 49% · تعادل 27% · فوز Fulham FC 24%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Nottingham Forest FC 1.4 – 0.9 Fulham FC. احتمال فوز Nottingham Forest FC 48% · تعادل 28% · فوز Fulham FC 24%.",
+        "news": "Nottingham Forest FC: ⚠️ Oliver Glasner reveals fresh Nottingham Forest injury concern ahead of key Fulham clash | ⚠️ Nottingham Forest dealt worrying injury blow during Newcastle United clash | ⚠️ Team News: Newcastle United vs. Nottingham Forest injury, suspension list, predicted XIs\nFulham FC: ⚠️ Fulham injury news: Alvaro Arbeloa issues Ryan Sessegnon, Josh King, Oscar Bobb updates before Nottingham Forest trip | ⚠️ Arsenal starting lineup vs. Fulham, Bukayo Saka injury update | ⚠️ Fulham v Arsenal: 2 big injury updates before kick-off"
       }
     },
     {
@@ -1028,15 +938,15 @@
       "homeTeam": "Falkirk",
       "awayTeam": "Hibernian",
       "xg": {
-        "home": 1.33,
-        "away": 1.23
+        "home": 1.32,
+        "away": 1.21
       },
       "confidence": "high",
       "analysis": {
         "form": "Falkirk: المركز 5 من 12، 27 نقطة في 21 مباراة. Hibernian: المركز 10 من 12، 21 نقطة في 20 مباراة.",
         "side": "Falkirk على أرضه: سجّل 12 واستقبل 10 في 10 مباريات. Hibernian خارج أرضه: سجّل 12 واستقبل 11 في 9 مباريات.",
         "goals": "الأهداف المتوقعة: Falkirk 1.3 – 1.2 Hibernian. احتمال فوز Falkirk 39% · تعادل 27% · فوز Hibernian 34%.",
-        "news": null
+        "news": "Falkirk: ⚠️ Kilmarnock v Falkirk: 2 big injury updates before kick-off\nHibernian: ⚠️ Hibernian: 2 big injury updates before kick-off"
       }
     },
     {
@@ -1049,24 +959,24 @@
       "day": "السبت",
       "time": "18:00",
       "kickoffISO": "2027-01-02T15:00:00.000Z",
-      "prob": 76,
+      "prob": 77,
       "probs": {
-        "home": 76,
-        "draw": 14,
+        "home": 77,
+        "draw": 13,
         "away": 10
       },
       "homeTeam": "Heart of Midlothian",
       "awayTeam": "Kilmarnock",
       "xg": {
-        "home": 3.03,
-        "away": 1.08
+        "home": 3.07,
+        "away": 1.05
       },
       "confidence": "high",
       "analysis": {
         "form": "Heart of Midlothian: المركز 3 من 12، 39 نقطة في 20 مباراة. Kilmarnock: المركز 11 من 12، 21 نقطة في 21 مباراة.",
         "side": "Heart of Midlothian على أرضه: سجّل 28 واستقبل 11 في 10 مباريات. Kilmarnock خارج أرضه: سجّل 11 واستقبل 16 في 10 مباريات.",
-        "goals": "الأهداف المتوقعة: Heart of Midlothian 3.0 – 1.1 Kilmarnock. احتمال فوز Heart of Midlothian 76% · تعادل 14% · فوز Kilmarnock 10%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Heart of Midlothian 3.1 – 1.1 Kilmarnock. احتمال فوز Heart of Midlothian 77% · تعادل 13% · فوز Kilmarnock 10%.",
+        "news": "Kilmarnock: ⚠️ Kilmarnock v Falkirk: 2 big injury updates before kick-off"
       }
     },
     {
@@ -1079,24 +989,24 @@
       "day": "السبت",
       "time": "18:00",
       "kickoffISO": "2027-01-02T15:00:00.000Z",
-      "prob": 50,
+      "prob": 53,
       "probs": {
-        "home": 50,
-        "draw": 24,
-        "away": 26
+        "home": 53,
+        "draw": 23,
+        "away": 24
       },
       "homeTeam": "Motherwell",
       "awayTeam": "St Johnstone",
       "xg": {
-        "home": 1.71,
-        "away": 1.18
+        "home": 1.76,
+        "away": 1.09
       },
       "confidence": "high",
       "analysis": {
         "form": "Motherwell: المركز 7 من 12، 22 نقطة في 21 مباراة. St Johnstone: المركز 8 من 12، 22 نقطة في 20 مباراة.",
         "side": "Motherwell على أرضه: سجّل 10 واستقبل 11 في 10 مباريات. St Johnstone خارج أرضه: سجّل 16 واستقبل 21 في 10 مباريات.",
-        "goals": "الأهداف المتوقعة: Motherwell 1.7 – 1.2 St Johnstone. احتمال فوز Motherwell 50% · تعادل 24% · فوز St Johnstone 26%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Motherwell 1.8 – 1.1 St Johnstone. احتمال فوز Motherwell 53% · تعادل 23% · فوز St Johnstone 24%.",
+        "news": "Motherwell: ⚠️ Aberdeen v Motherwell: 2 big injury updates before kick-off\nSt Johnstone: ⚠️ St Johnstone v Hearts: 2 big injury updates before kick-off | ⚠️ St Johnstone 0-0 Hearts: Player ratings, Reus the hero, Hibs man’s penalty miss, new injuries | ⚠️ Hearts Visit St Johnstone With Key Players Sidelined"
       }
     },
     {
@@ -1109,24 +1019,24 @@
       "day": "السبت",
       "time": "18:15",
       "kickoffISO": "2027-01-02T15:15:00Z",
-      "prob": 47,
+      "prob": 48,
       "probs": {
-        "home": 47,
+        "home": 48,
         "draw": 25,
-        "away": 28
+        "away": 27
       },
       "homeTeam": "Levante UD",
       "awayTeam": "Valencia CF",
       "xg": {
-        "home": 1.58,
-        "away": 1.16
+        "home": 1.6,
+        "away": 1.13
       },
       "confidence": "high",
       "analysis": {
         "form": "Levante UD: المركز 18 من 20، 13 نقطة في 17 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · خسارة · تعادل. Valencia CF: المركز 15 من 20، 17 نقطة في 17 مباراة، آخر 5 مباريات: خسارة · تعادل · فوز · تعادل · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Levante UD 1.6 – 1.2 Valencia CF. احتمال فوز Levante UD 47% · تعادل 25% · فوز Valencia CF 28%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Levante UD 1.6 – 1.1 Valencia CF. احتمال فوز Levante UD 48% · تعادل 25% · فوز Valencia CF 27%.",
+        "news": "Valencia CF: ⚠️ Valencia Basket draw record 2,000 fans to open training, TJ Shorts doubtful for Obradoiro"
       }
     },
     {
@@ -1139,24 +1049,24 @@
       "day": "السبت",
       "time": "19:00",
       "kickoffISO": "2027-01-02T16:00:00Z",
-      "prob": 41,
+      "prob": 40,
       "probs": {
-        "home": 36,
+        "home": 37,
         "draw": 23,
-        "away": 41
+        "away": 40
       },
       "homeTeam": "Stade Brestois 29",
       "awayTeam": "Olympique de Marseille",
       "xg": {
-        "home": 1.55,
-        "away": 1.67
+        "home": 1.58,
+        "away": 1.63
       },
       "confidence": "high",
       "analysis": {
         "form": "Stade Brestois 29: المركز 9 من 18، 21 نقطة في 14 مباراة، آخر 5 مباريات: خسارة · خسارة · فوز · فوز · فوز. Olympique de Marseille: المركز 2 من 18، 27 نقطة في 14 مباراة، آخر 5 مباريات: فوز · فوز · فوز · خسارة · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Stade Brestois 29 1.6 – 1.7 Olympique de Marseille. احتمال فوز Stade Brestois 29 36% · تعادل 23% · فوز Olympique de Marseille 41%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Stade Brestois 29 1.6 – 1.6 Olympique de Marseille. احتمال فوز Stade Brestois 29 37% · تعادل 23% · فوز Olympique de Marseille 40%.",
+        "news": "Olympique de Marseille: ⚠️ Canada defender Derek Cornelius returns to Marseille training pitch after 3 month injury absence - Canadian Soccer Daily -"
       }
     },
     {
@@ -1199,24 +1109,24 @@
       "day": "السبت",
       "time": "20:00",
       "kickoffISO": "2027-01-02T17:00:00Z",
-      "prob": 77,
+      "prob": 76,
       "probs": {
-        "home": 77,
+        "home": 76,
         "draw": 13,
-        "away": 10
+        "away": 11
       },
       "homeTeam": "AS Roma",
       "awayTeam": "Frosinone Calcio",
       "xg": {
-        "home": 3.14,
-        "away": 1.11
+        "home": 3.06,
+        "away": 1.13
       },
       "confidence": "high",
       "analysis": {
         "form": "AS Roma: المركز 4 من 20، 33 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · خسارة · خسارة · فوز · فوز. Frosinone Calcio: المركز 7 من 20، 27 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · فوز · تعادل · فوز · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: AS Roma 3.1 – 1.1 Frosinone Calcio. احتمال فوز AS Roma 77% · تعادل 13% · فوز Frosinone Calcio 10%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: AS Roma 3.1 – 1.1 Frosinone Calcio. احتمال فوز AS Roma 76% · تعادل 13% · فوز Frosinone Calcio 11%.",
+        "news": "AS Roma: ⚠️ Roma Set to Extend Gollini's Contract Until June 2029 After Svilar Injury Cover"
       }
     },
     {
@@ -1238,15 +1148,15 @@
       "homeTeam": "AFC Bournemouth",
       "awayTeam": "Aston Villa FC",
       "xg": {
-        "home": 1.7,
-        "away": 1.4
+        "home": 1.62,
+        "away": 1.34
       },
       "confidence": "high",
       "analysis": {
         "form": "AFC Bournemouth: المركز 10 من 20، 26 نقطة في 18 مباراة، آخر 5 مباريات: فوز · خسارة · تعادل · خسارة · خسارة. Aston Villa FC: المركز 8 من 20، 28 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · فوز · فوز · فوز · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: AFC Bournemouth 1.7 – 1.4 Aston Villa FC. احتمال فوز AFC Bournemouth 44% · تعادل 24% · فوز Aston Villa FC 32%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: AFC Bournemouth 1.6 – 1.3 Aston Villa FC. احتمال فوز AFC Bournemouth 44% · تعادل 24% · فوز Aston Villa FC 32%.",
+        "news": "AFC Bournemouth: ⚠️ Bournemouth face Aston Villa with Christie suspended and Scott back in predicted XI | ⚠️ Palace v Bournemouth: 2 big injury updates before kick-off | ⚠️ Bournemouth injury news: Marco Rose delivers triple fitness update ahead of Aston Villa fixture\nAston Villa FC: ⚠️ Unai Emery hints at double Aston Villa injury boost as 6 players could miss Liverpool game | ⚠️ Bournemouth face Aston Villa with Christie suspended and Scott back in predicted XI | ⚠️ Aston Villa Injury Update: Victor Lindelof Still Absent as Alysson Returns Before Bournemouth Trip"
       }
     },
     {
@@ -1289,24 +1199,24 @@
       "day": "السبت",
       "time": "22:45",
       "kickoffISO": "2027-01-02T19:45:00Z",
-      "prob": 55,
+      "prob": 52,
       "probs": {
-        "home": 24,
-        "draw": 21,
-        "away": 55
+        "home": 25,
+        "draw": 23,
+        "away": 52
       },
       "homeTeam": "AC Monza",
       "awayTeam": "AC Milan",
       "xg": {
-        "home": 1.22,
-        "away": 1.96
+        "home": 1.19,
+        "away": 1.84
       },
       "confidence": "high",
       "analysis": {
         "form": "AC Monza: المركز 12 من 20، 19 نقطة في 16 مباراة، آخر 5 مباريات: فوز · فوز · فوز · خسارة · فوز. AC Milan: المركز 3 من 20، 35 نقطة في 16 مباراة، آخر 5 مباريات: تعادل · تعادل · فوز · فوز · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: AC Monza 1.2 – 2.0 AC Milan. احتمال فوز AC Monza 24% · تعادل 21% · فوز AC Milan 55%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: AC Monza 1.2 – 1.8 AC Milan. احتمال فوز AC Monza 25% · تعادل 23% · فوز AC Milan 52%.",
+        "news": "AC Monza: ⚠️ Pulisic: Milan Must Beat Monza for Injured Gila | ⚠️ Milan get double no from Fiorentina and Monza over Eddy Kouadio after Gila injury | ⚠️ Amorim's Milan XI vs Monza 'almost obligatory' as six players remain injured\nAC Milan: ⚠️ AC Milan make approach to sign Man Utd star after Endrick injury blow changes plans | ⚠️ Pulisic: Milan Must Beat Monza for Injured Gila | ⚠️ January move to Milan ruled out as Endrick suffers serious injury in training"
       }
     },
     {
@@ -1349,24 +1259,24 @@
       "day": "السبت",
       "time": "23:00",
       "kickoffISO": "2027-01-02T20:00:00Z",
-      "prob": 49,
+      "prob": 50,
       "probs": {
-        "home": 30,
+        "home": 29,
         "draw": 21,
-        "away": 49
+        "away": 50
       },
       "homeTeam": "ES Troyes AC",
       "awayTeam": "Stade Rennais FC 1901",
       "xg": {
-        "home": 1.56,
-        "away": 2.02
+        "home": 1.52,
+        "away": 2.05
       },
       "confidence": "high",
       "analysis": {
         "form": "ES Troyes AC: المركز 14 من 18، 14 نقطة في 14 مباراة، آخر 5 مباريات: فوز · خسارة · خسارة · فوز · خسارة. Stade Rennais FC 1901: المركز 6 من 18، 23 نقطة في 14 مباراة، آخر 5 مباريات: فوز · فوز · خسارة · تعادل · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: ES Troyes AC 1.6 – 2.0 Stade Rennais FC 1901. احتمال فوز ES Troyes AC 30% · تعادل 21% · فوز Stade Rennais FC 1901 49%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: ES Troyes AC 1.5 – 2.0 Stade Rennais FC 1901. احتمال فوز ES Troyes AC 29% · تعادل 21% · فوز Stade Rennais FC 1901 50%.",
+        "news": "ES Troyes AC: ⚠️ Rennes' Do Marcolino out vs Troyes with ankle injury as Regragui hints at 'pleasant surprise'"
       }
     },
     {
@@ -1439,24 +1349,24 @@
       "day": "السبت",
       "time": "23:00",
       "kickoffISO": "2027-01-02T20:00:00Z",
-      "prob": 58,
+      "prob": 59,
       "probs": {
-        "home": 58,
+        "home": 59,
         "draw": 24,
-        "away": 18
+        "away": 17
       },
       "homeTeam": "FC Lorient",
       "awayTeam": "AJ Auxerre",
       "xg": {
-        "home": 1.65,
-        "away": 0.79
+        "home": 1.68,
+        "away": 0.77
       },
       "confidence": "high",
       "analysis": {
         "form": "FC Lorient: المركز 8 من 18، 22 نقطة في 14 مباراة، آخر 5 مباريات: فوز · فوز · خسارة · تعادل · فوز. AJ Auxerre: المركز 16 من 18، 13 نقطة في 14 مباراة، آخر 5 مباريات: تعادل · تعادل · خسارة · تعادل · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: FC Lorient 1.7 – 0.8 AJ Auxerre. احتمال فوز FC Lorient 58% · تعادل 24% · فوز AJ Auxerre 18%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: FC Lorient 1.7 – 0.8 AJ Auxerre. احتمال فوز FC Lorient 59% · تعادل 24% · فوز AJ Auxerre 17%.",
+        "news": "AJ Auxerre: ⚠️ Danny Namaso faces long absence with Auxerre ankle injury"
       }
     },
     {
@@ -1469,24 +1379,24 @@
       "day": "السبت",
       "time": "23:30",
       "kickoffISO": "2027-01-02T20:30:00Z",
-      "prob": 66,
+      "prob": 64,
       "probs": {
-        "home": 66,
-        "draw": 20,
-        "away": 14
+        "home": 64,
+        "draw": 21,
+        "away": 15
       },
       "homeTeam": "Sporting Clube de Portugal",
       "awayTeam": "CD Santa Clara",
       "xg": {
-        "home": 2.03,
-        "away": 0.82
+        "home": 1.95,
+        "away": 0.84
       },
       "confidence": "high",
       "analysis": {
         "form": "Sporting Clube de Portugal: المركز 3 من 18، 33 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · فوز · فوز · فوز · خسارة. CD Santa Clara: المركز 4 من 18، 29 نقطة في 16 مباراة، آخر 5 مباريات: فوز · تعادل · خسارة · تعادل · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Sporting Clube de Portugal 2.0 – 0.8 CD Santa Clara. احتمال فوز Sporting Clube de Portugal 66% · تعادل 20% · فوز CD Santa Clara 14%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Sporting Clube de Portugal 2.0 – 0.8 CD Santa Clara. احتمال فوز Sporting Clube de Portugal 64% · تعادل 21% · فوز CD Santa Clara 15%.",
+        "news": "Sporting Clube de Portugal: ⚠️ Sporting CP striker Luis Suárez suspended for Santa Clara clash after fifth yellow card"
       }
     },
     {
@@ -1499,24 +1409,24 @@
       "day": "الأحد",
       "time": "14:30",
       "kickoffISO": "2027-01-03T11:30:00Z",
-      "prob": 86,
+      "prob": 84,
       "probs": {
-        "home": 86,
-        "draw": 8,
-        "away": 6
+        "home": 84,
+        "draw": 9,
+        "away": 7
       },
       "homeTeam": "FC Internazionale Milano",
       "awayTeam": "US Sassuolo Calcio",
       "xg": {
-        "home": 4.06,
-        "away": 1.15
+        "home": 3.85,
+        "away": 1.18
       },
       "confidence": "high",
       "analysis": {
         "form": "FC Internazionale Milano: المركز 2 من 20، 37 نقطة في 16 مباراة، آخر 5 مباريات: فوز · تعادل · تعادل · فوز · تعادل. US Sassuolo Calcio: المركز 15 من 20، 15 نقطة في 16 مباراة، آخر 5 مباريات: فوز · فوز · خسارة · تعادل · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: FC Internazionale Milano 4.1 – 1.1 US Sassuolo Calcio. احتمال فوز FC Internazionale Milano 86% · تعادل 8% · فوز US Sassuolo Calcio 6%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: FC Internazionale Milano 3.9 – 1.2 US Sassuolo Calcio. احتمال فوز FC Internazionale Milano 84% · تعادل 9% · فوز US Sassuolo Calcio 7%.",
+        "news": "FC Internazionale Milano: ⚠️ Report: Inter have not ruled out bringing Donnarumma transfer forward to January | ⚠️ TMW: Inter still plan Çalhanoğlu renewal despite 50-day injury lay-off"
       }
     },
     {
@@ -1538,15 +1448,15 @@
       "homeTeam": "Rangers",
       "awayTeam": "Celtic",
       "xg": {
-        "home": 1.53,
-        "away": 1.42
+        "home": 1.46,
+        "away": 1.35
       },
       "confidence": "high",
       "analysis": {
         "form": "Rangers: المركز 1 من 12، 51 نقطة في 20 مباراة. Celtic: المركز 2 من 12، 47 نقطة في 20 مباراة.",
         "side": "Rangers على أرضه: سجّل 25 واستقبل 7 في 10 مباريات. Celtic خارج أرضه: سجّل 21 واستقبل 10 في 10 مباريات.",
         "goals": "الأهداف المتوقعة: Rangers 1.5 – 1.4 Celtic. احتمال فوز Rangers 40% · تعادل 25% · فوز Celtic 35%.",
-        "news": null
+        "news": "Rangers: ⚠️ Rangers v Celtic injury news: 5 out and 6 doubts as several face race against time | ⚠️ Rangers facing fresh Lawrence Shankland ‘concern’ after injury return – Expert | ⚠️ Rangers Injury Update: Dujon Sterling Battling to Be Fit for Celtic as Injury List Remains\nCeltic: ⚠️ Celtic Talking Points: Durán brace and Nygren injury | ⚠️ Rangers v Celtic injury news: 5 out and 6 doubts as several face race against time | ⚠️ Benjamin Nygren Celtic injury update as Martin O'Neill gives latest on four stars"
       }
     },
     {
@@ -1559,24 +1469,24 @@
       "day": "الأحد",
       "time": "16:00",
       "kickoffISO": "2027-01-03T13:00:00Z",
-      "prob": 59,
+      "prob": 60,
       "probs": {
-        "home": 59,
+        "home": 60,
         "draw": 20,
-        "away": 21
+        "away": 20
       },
       "homeTeam": "Villarreal CF",
       "awayTeam": "Sevilla FC",
       "xg": {
-        "home": 2.18,
-        "away": 1.23
+        "home": 2.21,
+        "away": 1.2
       },
       "confidence": "high",
       "analysis": {
         "form": "Villarreal CF: المركز 7 من 20، 27 نقطة في 17 مباراة، آخر 5 مباريات: فوز · فوز · فوز · فوز · خسارة. Sevilla FC: المركز 5 من 20، 29 نقطة في 17 مباراة، آخر 5 مباريات: فوز · تعادل · فوز · فوز · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Villarreal CF 2.2 – 1.2 Sevilla FC. احتمال فوز Villarreal CF 59% · تعادل 20% · فوز Sevilla FC 21%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Villarreal CF 2.2 – 1.2 Sevilla FC. احتمال فوز Villarreal CF 60% · تعادل 20% · فوز Sevilla FC 20%.",
+        "news": "Sevilla FC: ⚠️ Miguel Sierra says 2026 was 'incredible' as Sevilla winger eyes January return after shoulder injury"
       }
     },
     {
@@ -1598,15 +1508,15 @@
       "homeTeam": "Chelsea FC",
       "awayTeam": "Newcastle United FC",
       "xg": {
-        "home": 2.11,
-        "away": 1.42
+        "home": 2.02,
+        "away": 1.36
       },
       "confidence": "high",
       "analysis": {
         "form": "Chelsea FC: المركز 7 من 20، 29 نقطة في 18 مباراة، آخر 5 مباريات: فوز · فوز · خسارة · تعادل · فوز. Newcastle United FC: المركز 9 من 20، 26 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · خسارة · فوز · فوز · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Chelsea FC 2.1 – 1.4 Newcastle United FC. احتمال فوز Chelsea FC 53% · تعادل 21% · فوز Newcastle United FC 26%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Chelsea FC 2.0 – 1.4 Newcastle United FC. احتمال فوز Chelsea FC 53% · تعادل 21% · فوز Newcastle United FC 26%.",
+        "news": "Chelsea FC: ⚠️ Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso | ⚠️ Chelsea handed huge triple boost as three players ruled out for Newcastle United | ⚠️ Caicedo gives Alonso double Chelsea dilemma with new injury update\nNewcastle United FC: ⚠️ Chelsea XI vs Newcastle: Confirmed team news, predicted lineup and injury latest for Premier League | ⚠️ Newcastle confirm fourth suspended player this season, three more one booking away from ban | ⚠️ Newcastle Injury Update: Malick Thiaw Returns but Tino Livramento Remains Sidelined Before Chelsea Trip"
       }
     },
     {
@@ -1619,24 +1529,24 @@
       "day": "الأحد",
       "time": "17:00",
       "kickoffISO": "2027-01-03T14:00:00Z",
-      "prob": 46,
+      "prob": 47,
       "probs": {
-        "home": 32,
+        "home": 31,
         "draw": 22,
-        "away": 46
+        "away": 47
       },
       "homeTeam": "Udinese Calcio",
       "awayTeam": "Atalanta BC",
       "xg": {
-        "home": 1.51,
-        "away": 1.83
+        "home": 1.45,
+        "away": 1.84
       },
       "confidence": "high",
       "analysis": {
         "form": "Udinese Calcio: المركز 18 من 20، 12 نقطة في 16 مباراة، آخر 5 مباريات: فوز · خسارة · خسارة · فوز · تعادل. Atalanta BC: المركز 9 من 20، 23 نقطة في 16 مباراة، آخر 5 مباريات: تعادل · فوز · تعادل · فوز · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Udinese Calcio 1.5 – 1.8 Atalanta BC. احتمال فوز Udinese Calcio 32% · تعادل 22% · فوز Atalanta BC 46%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Udinese Calcio 1.5 – 1.8 Atalanta BC. احتمال فوز Udinese Calcio 31% · تعادل 22% · فوز Atalanta BC 47%.",
+        "news": "Udinese Calcio: ⚠️ Udinese eye Nzola as first of four Zanetti signings after Davis injury blow | ⚠️ Sports: Roma's match at Udinese suspended after Ndicka colla\nAtalanta BC: ⚠️ Line-ups Atalanta vs Como: team news and injuries | Serie A"
       }
     },
     {
@@ -1649,24 +1559,24 @@
       "day": "الأحد",
       "time": "17:00",
       "kickoffISO": "2027-01-03T14:00:00Z",
-      "prob": 81,
+      "prob": 83,
       "probs": {
-        "home": 81,
-        "draw": 13,
-        "away": 6
+        "home": 83,
+        "draw": 12,
+        "away": 5
       },
       "homeTeam": "Como 1907",
       "awayTeam": "US Lecce",
       "xg": {
-        "home": 2.57,
-        "away": 0.54
+        "home": 2.64,
+        "away": 0.51
       },
       "confidence": "high",
       "analysis": {
         "form": "Como 1907: المركز 5 من 20، 33 نقطة في 16 مباراة، آخر 5 مباريات: تعادل · فوز · خسارة · فوز · فوز. US Lecce: المركز 16 من 20، 13 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · خسارة · فوز · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Como 1907 2.6 – 0.5 US Lecce. احتمال فوز Como 1907 81% · تعادل 13% · فوز US Lecce 6%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Como 1907 2.6 – 0.5 US Lecce. احتمال فوز Como 1907 83% · تعادل 12% · فوز US Lecce 5%.",
+        "news": "US Lecce: ⚠️ Lecce injury update: Berisha returns to partial training, Pierotti works individually | ⚠️ Lecce vs Parma Kick-off Time, TV Channel, Form, H2H & Injuries | Serie A"
       }
     },
     {
@@ -1679,24 +1589,24 @@
       "day": "الأحد",
       "time": "17:00",
       "kickoffISO": "2027-01-03T14:00:00Z",
-      "prob": 46,
+      "prob": 48,
       "probs": {
-        "home": 28,
-        "draw": 26,
-        "away": 46
+        "home": 27,
+        "draw": 25,
+        "away": 48
       },
       "homeTeam": "Le Mans FC",
       "awayTeam": "Olympique Lyonnais",
       "xg": {
-        "home": 1.13,
-        "away": 1.53
+        "home": 1.1,
+        "away": 1.55
       },
       "confidence": "high",
       "analysis": {
         "form": "Le Mans FC: المركز 13 من 18، 15 نقطة في 14 مباراة، آخر 5 مباريات: خسارة · تعادل · فوز · فوز · تعادل. Olympique Lyonnais: المركز 4 من 18، 23 نقطة في 14 مباراة، آخر 5 مباريات: خسارة · فوز · خسارة · فوز · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Le Mans FC 1.1 – 1.5 Olympique Lyonnais. احتمال فوز Le Mans FC 28% · تعادل 26% · فوز Olympique Lyonnais 46%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Le Mans FC 1.1 – 1.6 Olympique Lyonnais. احتمال فوز Le Mans FC 27% · تعادل 25% · فوز Olympique Lyonnais 48%.",
+        "news": "Le Mans FC: ⚠️ Adil Bourabaa misses Le Mans-Lyon with an ankle problem"
       }
     },
     {
@@ -1709,24 +1619,24 @@
       "day": "الأحد",
       "time": "17:30",
       "kickoffISO": "2027-01-03T14:30:00.000Z",
-      "prob": 42,
+      "prob": 38,
       "probs": {
-        "home": 31,
+        "home": 35,
         "draw": 27,
-        "away": 42
+        "away": 38
       },
       "homeTeam": "St Mirren",
       "awayTeam": "Aberdeen",
       "xg": {
-        "home": 1.18,
-        "away": 1.41
+        "home": 1.22,
+        "away": 1.29
       },
       "confidence": "high",
       "analysis": {
         "form": "St Mirren: المركز 12 من 12، 21 نقطة في 21 مباراة. Aberdeen: المركز 9 من 12، 22 نقطة في 21 مباراة.",
         "side": "St Mirren على أرضه: سجّل 11 واستقبل 23 في 10 مباريات. Aberdeen خارج أرضه: سجّل 17 واستقبل 20 في 10 مباريات.",
-        "goals": "الأهداف المتوقعة: St Mirren 1.2 – 1.4 Aberdeen. احتمال فوز St Mirren 31% · تعادل 27% · فوز Aberdeen 42%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: St Mirren 1.2 – 1.3 Aberdeen. احتمال فوز St Mirren 35% · تعادل 27% · فوز Aberdeen 38%.",
+        "news": "St Mirren: ⚠️ St Mirren injury update on Mochrie, Phillips & King as Craig McLeish set to face off against former team-mate Martin Boyle\nAberdeen: ⚠️ Aberdeen v Motherwell: 2 big injury updates before kick-off | ⚠️ Aberdeen defender Lewis Mayo suffers fresh injury setback as boss Mario Frick vows to support centre-back | ⚠️ What We Know About the Aberdeen Shooting: One Dead, Several Injured at Aberdeen Town Plaza as Harford County Detectives Investigate"
       }
     },
     {
@@ -1739,24 +1649,24 @@
       "day": "الأحد",
       "time": "18:15",
       "kickoffISO": "2027-01-03T15:15:00Z",
-      "prob": 83,
+      "prob": 80,
       "probs": {
-        "home": 83,
-        "draw": 13,
-        "away": 4
+        "home": 80,
+        "draw": 15,
+        "away": 5
       },
       "homeTeam": "Real Madrid CF",
       "awayTeam": "Getafe CF",
       "xg": {
-        "home": 2.48,
-        "away": 0.41
+        "home": 2.28,
+        "away": 0.42
       },
       "confidence": "high",
       "analysis": {
         "form": "Real Madrid CF: المركز 2 من 20، 43 نقطة في 18 مباراة، آخر 5 مباريات: فوز · فوز · تعادل · فوز · خسارة. Getafe CF: المركز 16 من 20، 16 نقطة في 17 مباراة، آخر 5 مباريات: فوز · خسارة · خسارة · تعادل · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Real Madrid CF 2.5 – 0.4 Getafe CF. احتمال فوز Real Madrid CF 83% · تعادل 13% · فوز Getafe CF 4%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Real Madrid CF 2.3 – 0.4 Getafe CF. احتمال فوز Real Madrid CF 80% · تعادل 15% · فوز Getafe CF 5%.",
+        "news": "Real Madrid CF: ⚠️ Real Madrid’s Endrick facing up to five months out with foot injury | ⚠️ Real Madrid goalkeeper Courtois suffers ankle injury | ⚠️ Real Madrid’s Endrick suffers serious injury: How long will he be out?\nGetafe CF: ⚠️ Will Thibaut Courtois Play Against Getafe? Real Madrid Confirm Belgian Goalkeeper's Injury"
       }
     },
     {
@@ -1799,24 +1709,24 @@
       "day": "الأحد",
       "time": "19:15",
       "kickoffISO": "2027-01-03T16:15:00Z",
-      "prob": 65,
+      "prob": 62,
       "probs": {
-        "home": 65,
-        "draw": 21,
-        "away": 14
+        "home": 62,
+        "draw": 22,
+        "away": 16
       },
       "homeTeam": "Paris FC",
       "awayTeam": "Le Havre AC",
       "xg": {
-        "home": 1.91,
-        "away": 0.76
+        "home": 1.81,
+        "away": 0.78
       },
       "confidence": "high",
       "analysis": {
         "form": "Paris FC: المركز 3 من 18، 24 نقطة في 14 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · فوز · فوز. Le Havre AC: المركز 18 من 18، 8 نقاط في 14 مباراة، آخر 5 مباريات: فوز · فوز · خسارة · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Paris FC 1.9 – 0.8 Le Havre AC. احتمال فوز Paris FC 65% · تعادل 21% · فوز Le Havre AC 14%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Paris FC 1.8 – 0.8 Le Havre AC. احتمال فوز Paris FC 62% · تعادل 22% · فوز Le Havre AC 16%.",
+        "news": "Paris FC: ⚠️ Bonfire blast rocks French town near Paris, leaving 23 injured and six in critical condition | ⚠️ Khvicha Kvaratskhelia informed Paris Saint-Germain about the condition of his injured knee. We found out how his recovery is progressing"
       }
     },
     {
@@ -1829,24 +1739,24 @@
       "day": "الأحد",
       "time": "19:15",
       "kickoffISO": "2027-01-03T16:15:00Z",
-      "prob": 55,
+      "prob": 57,
       "probs": {
-        "home": 55,
-        "draw": 24,
-        "away": 21
+        "home": 57,
+        "draw": 23,
+        "away": 20
       },
       "homeTeam": "Lille OSC",
       "awayTeam": "RC Strasbourg Alsace",
       "xg": {
-        "home": 1.79,
-        "away": 1.02
+        "home": 1.82,
+        "away": 0.99
       },
       "confidence": "high",
       "analysis": {
         "form": "Lille OSC: المركز 7 من 18، 22 نقطة في 14 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · خسارة · فوز. RC Strasbourg Alsace: المركز 15 من 18، 13 نقطة في 14 مباراة، آخر 5 مباريات: خسارة · خسارة · فوز · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Lille OSC 1.8 – 1.0 RC Strasbourg Alsace. احتمال فوز Lille OSC 55% · تعادل 24% · فوز RC Strasbourg Alsace 21%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Lille OSC 1.8 – 1.0 RC Strasbourg Alsace. احتمال فوز Lille OSC 57% · تعادل 23% · فوز RC Strasbourg Alsace 20%.",
+        "news": "RC Strasbourg Alsace: ⚠️ Strasbourg eye €5m Romania full-back Tony Strata as Genesis Antwi injury cover"
       }
     },
     {
@@ -1859,24 +1769,24 @@
       "day": "الأحد",
       "time": "19:30",
       "kickoffISO": "2027-01-03T16:30:00Z",
-      "prob": 64,
+      "prob": 65,
       "probs": {
-        "home": 64,
+        "home": 65,
         "draw": 21,
-        "away": 15
+        "away": 14
       },
       "homeTeam": "Manchester City FC",
       "awayTeam": "Tottenham Hotspur FC",
       "xg": {
-        "home": 1.96,
-        "away": 0.82
+        "home": 1.92,
+        "away": 0.77
       },
       "confidence": "high",
       "analysis": {
         "form": "Manchester City FC: المركز 2 من 20، 35 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · فوز · فوز · تعادل · تعادل. Tottenham Hotspur FC: المركز 12 من 20، 24 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · فوز · خسارة · خسارة · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Manchester City FC 2.0 – 0.8 Tottenham Hotspur FC. احتمال فوز Manchester City FC 64% · تعادل 21% · فوز Tottenham Hotspur FC 15%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Manchester City FC 1.9 – 0.8 Tottenham Hotspur FC. احتمال فوز Manchester City FC 65% · تعادل 21% · فوز Tottenham Hotspur FC 14%.",
+        "news": "Manchester City FC: ⚠️ Tottenham get huge double injury boost for Man City after Roberto De Zerbi update | ⚠️ Man City Injury Update: Mateo Kovacic Remains Out Ahead of Tottenham Visit | ⚠️ Man City draw 0-0 at Everton to miss chance of cutting Arsenal lead to 1 point\nTottenham Hotspur FC: ⚠️ Tottenham Hotspur: News, Scores, Stats, Headlines, Injury Updates & More | ⚠️ Kudus, Tonali, Marmoush, Udogie, Savio - Tottenham injury updates and return dates | ⚠️ Kudus, Tonali and Tosin: Tottenham injury update ahead of Man City clash"
       }
     },
     {
@@ -1889,24 +1799,24 @@
       "day": "الأحد",
       "time": "20:00",
       "kickoffISO": "2027-01-03T17:00:00Z",
-      "prob": 56,
+      "prob": 59,
       "probs": {
-        "home": 19,
+        "home": 16,
         "draw": 25,
-        "away": 56
+        "away": 59
       },
       "homeTeam": "Parma Calcio 1913",
       "awayTeam": "SSC Napoli",
       "xg": {
-        "home": 0.79,
-        "away": 1.57
+        "home": 0.72,
+        "away": 1.62
       },
       "confidence": "high",
       "analysis": {
         "form": "Parma Calcio 1913: المركز 20 من 20، 11 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · فوز · خسارة · خسارة · خسارة. SSC Napoli: المركز 10 من 20، 21 نقطة في 16 مباراة، آخر 5 مباريات: تعادل · تعادل · خسارة · تعادل · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Parma Calcio 1913 0.8 – 1.6 SSC Napoli. احتمال فوز Parma Calcio 1913 19% · تعادل 25% · فوز SSC Napoli 56%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Parma Calcio 1913 0.7 – 1.6 SSC Napoli. احتمال فوز Parma Calcio 1913 16% · تعادل 25% · فوز SSC Napoli 59%.",
+        "news": "Parma Calcio 1913: ⚠️ Lecce vs Parma Kick-off Time, TV Channel, Form, H2H & Injuries | Serie A | ⚠️ Britschgi returns to Parma training after two muscle injuries, available vs Napoli on Jan 3 | ⚠️ Tomaselli joins Parma after two ACL injuries: \"I can express myself 100% here\"\nSSC Napoli: ⚠️ Napoli injury news: Buongiorno close to long-awaited return"
       }
     },
     {
@@ -1919,24 +1829,24 @@
       "day": "الأحد",
       "time": "20:30",
       "kickoffISO": "2027-01-03T17:30:00Z",
-      "prob": 45,
+      "prob": 41,
       "probs": {
-        "home": 32,
-        "draw": 23,
-        "away": 45
+        "home": 35,
+        "draw": 24,
+        "away": 41
       },
       "homeTeam": "Real Racing Club de Santander",
       "awayTeam": "Athletic Club",
       "xg": {
-        "home": 1.43,
-        "away": 1.75
+        "home": 1.48,
+        "away": 1.6
       },
       "confidence": "high",
       "analysis": {
         "form": "Real Racing Club de Santander: المركز 12 من 20، 21 نقطة في 17 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · فوز · فوز. Athletic Club: المركز 6 من 20، 27 نقطة في 17 مباراة، آخر 5 مباريات: فوز · تعادل · فوز · تعادل · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Real Racing Club de Santander 1.4 – 1.8 Athletic Club. احتمال فوز Real Racing Club de Santander 32% · تعادل 23% · فوز Athletic Club 45%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Real Racing Club de Santander 1.5 – 1.6 Athletic Club. احتمال فوز Real Racing Club de Santander 35% · تعادل 24% · فوز Athletic Club 41%.",
+        "news": "Real Racing Club de Santander: ⚠️ Santander manager: “Zabiri has a minor injury, but he will be fine and ready to play”\nAthletic Club: ⚠️ 🚨 Athletic lose Berenguer to a left calf injury | ⚠️ Max Power: Wigan Athletic captain facing long spell out with hamstring injury | ⚠️ Mundo Deportivo: 4 Athletic Club players train separately, 3 ruled out vs Racing"
       }
     },
     {
@@ -1949,24 +1859,24 @@
       "day": "الأحد",
       "time": "20:30",
       "kickoffISO": "2027-01-03T17:30:00Z",
-      "prob": 41,
+      "prob": 44,
       "probs": {
-        "home": 34,
-        "draw": 25,
-        "away": 41
+        "home": 32,
+        "draw": 24,
+        "away": 44
       },
       "homeTeam": "Málaga CF",
       "awayTeam": "Elche CF",
       "xg": {
-        "home": 1.35,
-        "away": 1.51
+        "home": 1.29,
+        "away": 1.55
       },
       "confidence": "high",
       "analysis": {
         "form": "Málaga CF: المركز 20 من 20، 5 نقاط في 17 مباراة، آخر 5 مباريات: خسارة · خسارة · خسارة · خسارة · خسارة. Elche CF: المركز 19 من 20، 12 نقطة في 17 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · خسارة · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Málaga CF 1.4 – 1.5 Elche CF. احتمال فوز Málaga CF 34% · تعادل 25% · فوز Elche CF 41%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Málaga CF 1.3 – 1.6 Elche CF. احتمال فوز Málaga CF 32% · تعادل 24% · فوز Elche CF 44%.",
+        "news": "Málaga CF: ⚠️ Sport: Salinas returns to Málaga training in mask, but six ruled out against Elche | ⚠️ Málaga's Ramón Enríquez has knee arthroscopy to clear fibrosis, no return date given"
       }
     },
     {
@@ -2009,24 +1919,24 @@
       "day": "الأحد",
       "time": "22:45",
       "kickoffISO": "2027-01-03T19:45:00Z",
-      "prob": 44,
+      "prob": 39,
       "probs": {
-        "home": 31,
+        "home": 36,
         "draw": 25,
-        "away": 44
+        "away": 39
       },
       "homeTeam": "Racing Club de Lens",
       "awayTeam": "Paris Saint-Germain FC",
       "xg": {
-        "home": 1.34,
-        "away": 1.63
+        "home": 1.42,
+        "away": 1.47
       },
       "confidence": "high",
       "analysis": {
         "form": "Racing Club de Lens: المركز 10 من 18، 20 نقطة في 14 مباراة، آخر 5 مباريات: فوز · خسارة · فوز · تعادل · خسارة. Paris Saint-Germain FC: المركز 1 من 18، 35 نقطة في 14 مباراة، آخر 5 مباريات: فوز · فوز · فوز · فوز · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Racing Club de Lens 1.3 – 1.6 Paris Saint-Germain FC. احتمال فوز Racing Club de Lens 31% · تعادل 25% · فوز Paris Saint-Germain FC 44%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Racing Club de Lens 1.4 – 1.5 Paris Saint-Germain FC. احتمال فوز Racing Club de Lens 36% · تعادل 25% · فوز Paris Saint-Germain FC 39%.",
+        "news": "Paris Saint-Germain FC: ⚠️ PSG Star Khvicha Kvaratskhelia Provides Major Injury Recovery Update | ⚠️ PSG's Kvaratskhelia says knee 'is doing well' as he targets faster return from eight-month injury | ⚠️ Nerozzi on Yildiz PSG link: \"Sometimes it's better to miss certain trains\""
       }
     },
     {
@@ -2039,24 +1949,24 @@
       "day": "الأحد",
       "time": "23:00",
       "kickoffISO": "2027-01-03T20:00:00Z",
-      "prob": 50,
+      "prob": 48,
       "probs": {
-        "home": 50,
-        "draw": 26,
-        "away": 24
+        "home": 48,
+        "draw": 27,
+        "away": 25
       },
       "homeTeam": "RC Celta de Vigo",
       "awayTeam": "RC Deportivo La Coruña",
       "xg": {
-        "home": 1.49,
-        "away": 0.94
+        "home": 1.41,
+        "away": 0.93
       },
       "confidence": "high",
       "analysis": {
         "form": "RC Celta de Vigo: المركز 17 من 20، 14 نقطة في 17 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · خسارة · خسارة. RC Deportivo La Coruña: المركز 13 من 20، 19 نقطة في 17 مباراة، آخر 5 مباريات: خسارة · تعادل · فوز · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: RC Celta de Vigo 1.5 – 0.9 RC Deportivo La Coruña. احتمال فوز RC Celta de Vigo 50% · تعادل 26% · فوز RC Deportivo La Coruña 24%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: RC Celta de Vigo 1.4 – 0.9 RC Deportivo La Coruña. احتمال فوز RC Celta de Vigo 48% · تعادل 27% · فوز RC Deportivo La Coruña 25%.",
+        "news": "RC Celta de Vigo: ⚠️ Zakaria out vs Celta with muscle injury at Deportivo | ⚠️ Deportivo striker Zakaria Eddahchouri out of Celta derby with muscle injury | ⚠️ Line-ups Leganes vs Celta vigo b: team news and injuries | Segunda División\nRC Deportivo La Coruña: ⚠️ Deportivo striker Zakaria Eddahchouri out of Celta derby with muscle injury | ⚠️ Mundo Deportivo: 4 Athletic Club players train separately, 3 ruled out vs Racing"
       }
     },
     {
@@ -2116,7 +2026,7 @@
         "form": "Real Betis Balompié: المركز 4 من 20، 31 نقطة في 17 مباراة، آخر 5 مباريات: خسارة · تعادل · فوز · خسارة · تعادل. Deportivo Alavés: المركز 9 من 20، 24 نقطة في 17 مباراة، آخر 5 مباريات: فوز · تعادل · تعادل · فوز · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
         "goals": "الأهداف المتوقعة: Real Betis Balompié 2.0 – 1.2 Deportivo Alavés. احتمال فوز Real Betis Balompié 55% · تعادل 22% · فوز Deportivo Alavés 23%.",
-        "news": null
+        "news": "Deportivo Alavés: ✅ Alavés return to training with Croatian defender Kumar on trial as five players near free agency"
       }
     },
     {
@@ -2159,24 +2069,24 @@
       "day": "الثلاثاء",
       "time": "20:30",
       "kickoffISO": "2027-01-05T17:30:00Z",
-      "prob": 43,
+      "prob": 44,
       "probs": {
-        "home": 43,
+        "home": 44,
         "draw": 24,
-        "away": 33
+        "away": 32
       },
       "homeTeam": "Genoa CFC",
       "awayTeam": "AC Monza",
       "xg": {
-        "home": 1.62,
-        "away": 1.39
+        "home": 1.6,
+        "away": 1.33
       },
       "confidence": "high",
       "analysis": {
         "form": "Genoa CFC: المركز 14 من 20، 17 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · خسارة · تعادل · خسارة · فوز. AC Monza: المركز 12 من 20، 19 نقطة في 16 مباراة، آخر 5 مباريات: فوز · فوز · فوز · خسارة · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Genoa CFC 1.6 – 1.4 AC Monza. احتمال فوز Genoa CFC 43% · تعادل 24% · فوز AC Monza 33%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Genoa CFC 1.6 – 1.3 AC Monza. احتمال فوز Genoa CFC 44% · تعادل 24% · فوز AC Monza 32%.",
+        "news": "Genoa CFC: ⚠️ Di Marzio: Genoa forward Junior Messias suffers moderate calf injury, expected out for two months | ⚠️ Genoa, calf injury for Messias: his condition updated\nAC Monza: ⚠️ Pulisic: Milan Must Beat Monza for Injured Gila | ⚠️ Milan get double no from Fiorentina and Monza over Eddy Kouadio after Gila injury | ⚠️ Amorim's Milan XI vs Monza 'almost obligatory' as six players remain injured"
       }
     },
     {
@@ -2198,15 +2108,15 @@
       "homeTeam": "Venezia FC",
       "awayTeam": "AS Roma",
       "xg": {
-        "home": 0.81,
-        "away": 2.22
+        "home": 0.8,
+        "away": 2.2
       },
       "confidence": "high",
       "analysis": {
         "form": "Venezia FC: المركز 19 من 20، 11 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · تعادل · فوز · تعادل · خسارة. AS Roma: المركز 4 من 20، 33 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · خسارة · خسارة · فوز · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
         "goals": "الأهداف المتوقعة: Venezia FC 0.8 – 2.2 AS Roma. احتمال فوز Venezia FC 12% · تعادل 19% · فوز AS Roma 69%.",
-        "news": null
+        "news": "Venezia FC: ⚠️ Torino vs Venezia lineups: Comuzzo back from ban, Bella-Kotchap in for suspended Juan Jesus\nAS Roma: ⚠️ Roma Set to Extend Gollini's Contract Until June 2029 After Svilar Injury Cover"
       }
     },
     {
@@ -2219,24 +2129,24 @@
       "day": "الثلاثاء",
       "time": "22:30",
       "kickoffISO": "2027-01-05T19:30:00Z",
-      "prob": 58,
+      "prob": 57,
       "probs": {
-        "home": 58,
-        "draw": 23,
+        "home": 57,
+        "draw": 24,
         "away": 19
       },
       "homeTeam": "Arsenal FC",
       "awayTeam": "Brentford FC",
       "xg": {
-        "home": 1.73,
-        "away": 0.87
+        "home": 1.65,
+        "away": 0.83
       },
       "confidence": "high",
       "analysis": {
         "form": "Arsenal FC: المركز 1 من 20، 41 نقطة في 18 مباراة، آخر 5 مباريات: فوز · تعادل · فوز · فوز · تعادل. Brentford FC: المركز 6 من 20، 29 نقطة في 18 مباراة، آخر 5 مباريات: فوز · تعادل · خسارة · فوز · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Arsenal FC 1.7 – 0.9 Brentford FC. احتمال فوز Arsenal FC 58% · تعادل 23% · فوز Brentford FC 19%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Arsenal FC 1.6 – 0.8 Brentford FC. احتمال فوز Arsenal FC 57% · تعادل 24% · فوز Brentford FC 19%.",
+        "news": "Arsenal FC: ⚠️ Arsenal History: Arsene Wenger turns to the injured Kim Kallstrom on deadline day | ⚠️ Arsenal get Bukayo Saka injury boost that could force brutal Max Dowman decision | ⚠️ Arsenal injury boost confirmed in training pictures before Fulham clash\nBrentford FC: ⚠️ Coventry City v Brentford team news: Andrews confirms Jensen injury | ⚠️ Brentford Team News and Predicted XI vs Coventry City: Mathias Jensen Suffers Hamstring Injury | ⚠️ Brentford's Sepp van den Berg: injury recovery was 'mentally a rollercoaster'"
       }
     },
     {
@@ -2249,24 +2159,24 @@
       "day": "الثلاثاء",
       "time": "22:30",
       "kickoffISO": "2027-01-05T19:30:00Z",
-      "prob": 63,
+      "prob": 68,
       "probs": {
-        "home": 63,
-        "draw": 21,
-        "away": 16
+        "home": 68,
+        "draw": 19,
+        "away": 13
       },
       "homeTeam": "Brighton & Hove Albion FC",
       "awayTeam": "AFC Bournemouth",
       "xg": {
-        "home": 1.94,
-        "away": 0.84
+        "home": 2.05,
+        "away": 0.75
       },
       "confidence": "high",
       "analysis": {
         "form": "Brighton & Hove Albion FC: المركز 3 من 20، 34 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · فوز · فوز · فوز · تعادل. AFC Bournemouth: المركز 10 من 20، 26 نقطة في 18 مباراة، آخر 5 مباريات: فوز · خسارة · تعادل · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Brighton & Hove Albion FC 1.9 – 0.8 AFC Bournemouth. احتمال فوز Brighton & Hove Albion FC 63% · تعادل 21% · فوز AFC Bournemouth 16%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Brighton & Hove Albion FC 2.1 – 0.8 AFC Bournemouth. احتمال فوز Brighton & Hove Albion FC 68% · تعادل 19% · فوز AFC Bournemouth 13%.",
+        "news": "AFC Bournemouth: ⚠️ Bournemouth face Aston Villa with Christie suspended and Scott back in predicted XI | ⚠️ Palace v Bournemouth: 2 big injury updates before kick-off | ⚠️ Bournemouth injury news: Marco Rose delivers triple fitness update ahead of Aston Villa fixture"
       }
     },
     {
@@ -2288,15 +2198,15 @@
       "homeTeam": "Nottingham Forest FC",
       "awayTeam": "Hull City AFC",
       "xg": {
-        "home": 1.35,
-        "away": 1.06
+        "home": 1.29,
+        "away": 1.01
       },
       "confidence": "high",
       "analysis": {
         "form": "Nottingham Forest FC: المركز 13 من 20، 19 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · خسارة · فوز · تعادل · تعادل. Hull City AFC: المركز 11 من 20، 25 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · فوز · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Nottingham Forest FC 1.4 – 1.1 Hull City AFC. احتمال فوز Nottingham Forest FC 43% · تعادل 28% · فوز Hull City AFC 29%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Nottingham Forest FC 1.3 – 1.0 Hull City AFC. احتمال فوز Nottingham Forest FC 43% · تعادل 28% · فوز Hull City AFC 29%.",
+        "news": "Nottingham Forest FC: ⚠️ Oliver Glasner reveals fresh Nottingham Forest injury concern ahead of key Fulham clash | ⚠️ Nottingham Forest dealt worrying injury blow during Newcastle United clash | ⚠️ Team News: Newcastle United vs. Nottingham Forest injury, suspension list, predicted XIs\nHull City AFC: ⚠️ Hull City set for double injury boost ahead of Sunderland visit | ⚠️ Hull City: News, Scores, Stats, Headlines, Injury Updates & More | ⚠️ Hull City record signing Nobel Mendy ruled out four weeks with hamstring injury"
       }
     },
     {
@@ -2311,22 +2221,22 @@
       "kickoffISO": "2027-01-05T19:30:00Z",
       "prob": 39,
       "probs": {
-        "home": 36,
-        "draw": 25,
+        "home": 35,
+        "draw": 26,
         "away": 39
       },
       "homeTeam": "Everton FC",
       "awayTeam": "Aston Villa FC",
       "xg": {
-        "home": 1.35,
-        "away": 1.42
+        "home": 1.28,
+        "away": 1.35
       },
       "confidence": "high",
       "analysis": {
         "form": "Everton FC: المركز 14 من 20، 19 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · خسارة · خسارة · خسارة · تعادل. Aston Villa FC: المركز 8 من 20، 28 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · فوز · فوز · فوز · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Everton FC 1.3 – 1.4 Aston Villa FC. احتمال فوز Everton FC 36% · تعادل 25% · فوز Aston Villa FC 39%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Everton FC 1.3 – 1.4 Aston Villa FC. احتمال فوز Everton FC 35% · تعادل 26% · فوز Aston Villa FC 39%.",
+        "news": "Everton FC: ⚠️ Why isn’t Mateo Kovacic playing for Manchester City against Everton? Injury and possible transfer update | ⚠️ Team News: Leeds United vs. Everton injury, suspension list, predicted XIs | ⚠️ Everton Injury Update: Christian Norgaard Still Out as Moyes Enjoys Near-Clean Bill of Health Before Leeds\nAston Villa FC: ⚠️ Unai Emery hints at double Aston Villa injury boost as 6 players could miss Liverpool game | ⚠️ Bournemouth face Aston Villa with Christie suspended and Scott back in predicted XI | ⚠️ Aston Villa Injury Update: Victor Lindelof Still Absent as Alysson Returns Before Bournemouth Trip"
       }
     },
     {
@@ -2339,24 +2249,24 @@
       "day": "الثلاثاء",
       "time": "22:45",
       "kickoffISO": "2027-01-05T19:45:00Z",
-      "prob": 75,
+      "prob": 70,
       "probs": {
-        "home": 75,
-        "draw": 15,
-        "away": 10
+        "home": 70,
+        "draw": 17,
+        "away": 13
       },
       "homeTeam": "AC Milan",
       "awayTeam": "ACF Fiorentina",
       "xg": {
-        "home": 2.63,
-        "away": 0.85
+        "home": 2.37,
+        "away": 0.9
       },
       "confidence": "high",
       "analysis": {
         "form": "AC Milan: المركز 3 من 20، 35 نقطة في 16 مباراة، آخر 5 مباريات: تعادل · تعادل · فوز · فوز · فوز. ACF Fiorentina: المركز 17 من 20، 12 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · خسارة · فوز · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: AC Milan 2.6 – 0.9 ACF Fiorentina. احتمال فوز AC Milan 75% · تعادل 15% · فوز ACF Fiorentina 10%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: AC Milan 2.4 – 0.9 ACF Fiorentina. احتمال فوز AC Milan 70% · تعادل 17% · فوز ACF Fiorentina 13%.",
+        "news": "AC Milan: ⚠️ AC Milan make approach to sign Man Utd star after Endrick injury blow changes plans | ⚠️ Pulisic: Milan Must Beat Monza for Injured Gila | ⚠️ January move to Milan ruled out as Endrick suffers serious injury in training"
       }
     },
     {
@@ -2369,24 +2279,24 @@
       "day": "الثلاثاء",
       "time": "23:15",
       "kickoffISO": "2027-01-05T20:15:00Z",
-      "prob": 46,
+      "prob": 45,
       "probs": {
         "home": 27,
-        "draw": 27,
-        "away": 46
+        "draw": 28,
+        "away": 45
       },
       "homeTeam": "Sunderland AFC",
       "awayTeam": "Liverpool FC",
       "xg": {
-        "home": 1.03,
-        "away": 1.42
+        "home": 0.98,
+        "away": 1.36
       },
       "confidence": "high",
       "analysis": {
         "form": "Sunderland AFC: المركز 16 من 20، 17 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · فوز · تعادل · تعادل · فوز. Liverpool FC: المركز 4 من 20، 33 نقطة في 18 مباراة، آخر 5 مباريات: فوز · تعادل · فوز · تعادل · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Sunderland AFC 1.0 – 1.4 Liverpool FC. احتمال فوز Sunderland AFC 27% · تعادل 27% · فوز Liverpool FC 46%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Sunderland AFC 1.0 – 1.4 Liverpool FC. احتمال فوز Sunderland AFC 27% · تعادل 28% · فوز Liverpool FC 45%.",
+        "news": "Sunderland AFC: ⚠️ Le Bris hopeful of Sunderland injury boosts against Hull | ⚠️ Sunderland director: January priorities identified, but injury returns come first | ⚠️ Regis Le Bris Explains Why Sunderland Trio Missed Man United In Worrying Injury Update\nLiverpool FC: ⚠️ Liverpool head coach Andoni Iraola allays fears over Bradley Barcola injury | ⚠️ Liverpool injury latest: Bradley Barcola, Virgil van Dijk and more | ⚠️ Liverpool FC: News, Scores, Stats, Headlines, Injury Updates & More"
       }
     },
     {
@@ -2459,24 +2369,24 @@
       "day": "الأربعاء",
       "time": "17:00",
       "kickoffISO": "2027-01-06T14:00:00Z",
-      "prob": 44,
+      "prob": 46,
       "probs": {
-        "home": 44,
-        "draw": 28,
-        "away": 28
+        "home": 46,
+        "draw": 29,
+        "away": 25
       },
       "homeTeam": "US Lecce",
       "awayTeam": "Parma Calcio 1913",
       "xg": {
-        "home": 1.25,
-        "away": 0.93
+        "home": 1.26,
+        "away": 0.86
       },
       "confidence": "high",
       "analysis": {
         "form": "US Lecce: المركز 16 من 20، 13 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · خسارة · فوز · خسارة · خسارة. Parma Calcio 1913: المركز 20 من 20، 11 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · فوز · خسارة · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: US Lecce 1.3 – 0.9 Parma Calcio 1913. احتمال فوز US Lecce 44% · تعادل 28% · فوز Parma Calcio 1913 28%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: US Lecce 1.3 – 0.9 Parma Calcio 1913. احتمال فوز US Lecce 46% · تعادل 29% · فوز Parma Calcio 1913 25%.",
+        "news": "US Lecce: ⚠️ Lecce injury update: Berisha returns to partial training, Pierotti works individually | ⚠️ Lecce vs Parma Kick-off Time, TV Channel, Form, H2H & Injuries | Serie A\nParma Calcio 1913: ⚠️ Lecce vs Parma Kick-off Time, TV Channel, Form, H2H & Injuries | Serie A | ⚠️ Britschgi returns to Parma training after two muscle injuries, available vs Napoli on Jan 3 | ⚠️ Tomaselli joins Parma after two ACL injuries: \"I can express myself 100% here\""
       }
     },
     {
@@ -2489,24 +2399,24 @@
       "day": "الأربعاء",
       "time": "20:00",
       "kickoffISO": "2027-01-06T17:00:00Z",
-      "prob": 45,
+      "prob": 46,
       "probs": {
-        "home": 31,
-        "draw": 24,
-        "away": 45
+        "home": 29,
+        "draw": 25,
+        "away": 46
       },
       "homeTeam": "Atalanta BC",
       "awayTeam": "Como 1907",
       "xg": {
-        "home": 1.28,
-        "away": 1.6
+        "home": 1.25,
+        "away": 1.63
       },
       "confidence": "high",
       "analysis": {
         "form": "Atalanta BC: المركز 9 من 20، 23 نقطة في 16 مباراة، آخر 5 مباريات: تعادل · فوز · تعادل · فوز · تعادل. Como 1907: المركز 5 من 20، 33 نقطة في 16 مباراة، آخر 5 مباريات: تعادل · فوز · خسارة · فوز · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Atalanta BC 1.3 – 1.6 Como 1907. احتمال فوز Atalanta BC 31% · تعادل 24% · فوز Como 1907 45%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Atalanta BC 1.2 – 1.6 Como 1907. احتمال فوز Atalanta BC 29% · تعادل 25% · فوز Como 1907 46%.",
+        "news": "Atalanta BC: ⚠️ Line-ups Atalanta vs Como: team news and injuries | Serie A"
       }
     },
     {
@@ -2528,15 +2438,15 @@
       "homeTeam": "Fulham FC",
       "awayTeam": "Tottenham Hotspur FC",
       "xg": {
-        "home": 1.09,
-        "away": 1.09
+        "home": 1.04,
+        "away": 1.04
       },
       "confidence": "high",
       "analysis": {
         "form": "Fulham FC: المركز 18 من 20، 13 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · خسارة · خسارة · خسارة · تعادل. Tottenham Hotspur FC: المركز 12 من 20، 24 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · فوز · خسارة · خسارة · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Fulham FC 1.1 – 1.1 Tottenham Hotspur FC. احتمال فوز Fulham FC 35% · تعادل 30% · فوز Tottenham Hotspur FC 35%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Fulham FC 1.0 – 1.0 Tottenham Hotspur FC. احتمال فوز Fulham FC 35% · تعادل 30% · فوز Tottenham Hotspur FC 35%.",
+        "news": "Fulham FC: ⚠️ Fulham injury news: Alvaro Arbeloa issues Ryan Sessegnon, Josh King, Oscar Bobb updates before Nottingham Forest trip | ⚠️ Arsenal starting lineup vs. Fulham, Bukayo Saka injury update | ⚠️ Fulham v Arsenal: 2 big injury updates before kick-off\nTottenham Hotspur FC: ⚠️ Tottenham Hotspur: News, Scores, Stats, Headlines, Injury Updates & More | ⚠️ Kudus, Tonali, Marmoush, Udogie, Savio - Tottenham injury updates and return dates | ⚠️ Kudus, Tonali and Tosin: Tottenham injury update ahead of Man City clash"
       }
     },
     {
@@ -2558,15 +2468,15 @@
       "homeTeam": "Crystal Palace FC",
       "awayTeam": "Chelsea FC",
       "xg": {
-        "home": 1.53,
-        "away": 2.08
+        "home": 1.46,
+        "away": 1.98
       },
       "confidence": "high",
       "analysis": {
         "form": "Crystal Palace FC: المركز 19 من 20، 13 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · تعادل · تعادل · فوز · تعادل. Chelsea FC: المركز 7 من 20، 29 نقطة في 18 مباراة، آخر 5 مباريات: فوز · فوز · خسارة · تعادل · فوز.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Crystal Palace FC 1.5 – 2.1 Chelsea FC. احتمال فوز Crystal Palace FC 29% · تعادل 21% · فوز Chelsea FC 50%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Crystal Palace FC 1.5 – 2.0 Chelsea FC. احتمال فوز Crystal Palace FC 29% · تعادل 21% · فوز Chelsea FC 50%.",
+        "news": "Crystal Palace FC: ⚠️ Crystal Palace Injury Update: Jean-Philippe Mateta Remains Out as Frank's Injury List Tests Palace | ⚠️ Team News: Crystal Palace vs. Bournemouth injury, suspension list, predicted XIs | ⚠️ Crystal Palace Injury News: Jean-Philippe Mateta Still Out as Thomas Frank Prepares for Bournemouth\nChelsea FC: ⚠️ Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso | ⚠️ Chelsea handed huge triple boost as three players ruled out for Newcastle United | ⚠️ Caicedo gives Alonso double Chelsea dilemma with new injury update"
       }
     },
     {
@@ -2579,24 +2489,24 @@
       "day": "الأربعاء",
       "time": "22:30",
       "kickoffISO": "2027-01-06T19:30:00Z",
-      "prob": 47,
+      "prob": 46,
       "probs": {
-        "home": 47,
-        "draw": 24,
+        "home": 46,
+        "draw": 25,
         "away": 29
       },
       "homeTeam": "Ipswich Town FC",
       "awayTeam": "Coventry City FC",
       "xg": {
-        "home": 1.73,
-        "away": 1.32
+        "home": 1.65,
+        "away": 1.26
       },
       "confidence": "high",
       "analysis": {
         "form": "Ipswich Town FC: المركز 20 من 20، 13 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · خسارة · خسارة. Coventry City FC: المركز 17 من 20، 16 نقطة في 18 مباراة، آخر 5 مباريات: خسارة · خسارة · تعادل · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Ipswich Town FC 1.7 – 1.3 Coventry City FC. احتمال فوز Ipswich Town FC 47% · تعادل 24% · فوز Coventry City FC 29%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Ipswich Town FC 1.6 – 1.3 Coventry City FC. احتمال فوز Ipswich Town FC 46% · تعادل 25% · فوز Coventry City FC 29%.",
+        "news": "Ipswich Town FC: ⚠️ Arsenal vs Ipswich Town preview: Injuries, suspensions, and predicted lineups | ⚠️ Predicted Chelsea Line-Up vs Ipswich Town: Xabi Alonso Opts For False Nine Amid Joao Pedro Injury Concerns | ⚠️ Team News: Ipswich Town vs. Chelsea injury, suspension list, predicted XIs\nCoventry City FC: ⚠️ Dominik Szoboszlai should get new Liverpool role vs Coventry City as injury and illness wreak havoc | ⚠️ Coventry City v Brentford team news: Andrews confirms Jensen injury | ⚠️ Preview: Liverpool predicted lineup vs. Coventry City: Andoni Iraola makes change as suspended defender returns"
       }
     },
     {
@@ -2609,24 +2519,24 @@
       "day": "الأربعاء",
       "time": "22:45",
       "kickoffISO": "2027-01-06T19:45:00Z",
-      "prob": 42,
+      "prob": 41,
       "probs": {
-        "home": 42,
+        "home": 41,
         "draw": 21,
-        "away": 37
+        "away": 38
       },
       "homeTeam": "SS Lazio",
       "awayTeam": "FC Internazionale Milano",
       "xg": {
-        "home": 2.02,
-        "away": 1.88
+        "home": 1.93,
+        "away": 1.86
       },
       "confidence": "high",
       "analysis": {
         "form": "SS Lazio: المركز 1 من 20، 42 نقطة في 16 مباراة، آخر 5 مباريات: فوز · فوز · تعادل · فوز · فوز. FC Internazionale Milano: المركز 2 من 20، 37 نقطة في 16 مباراة، آخر 5 مباريات: فوز · تعادل · تعادل · فوز · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: SS Lazio 2.0 – 1.9 FC Internazionale Milano. احتمال فوز SS Lazio 42% · تعادل 21% · فوز FC Internazionale Milano 37%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: SS Lazio 1.9 – 1.9 FC Internazionale Milano. احتمال فوز SS Lazio 41% · تعادل 21% · فوز FC Internazionale Milano 38%.",
+        "news": "SS Lazio: ⚠️ Fiorentina vs Lazio: Gonçalves doubts grow, Fagioli in line to start for suspended Oulai | ⚠️ Vanoli confirms Pongracic return as Fiorentina host Lazio; Pedro and Joao Mario doubtful | ⚠️ Fiorentina boss Vanoli set to revive 3-5-2 vs Lazio with Pongracic back, Oulaï suspended\nFC Internazionale Milano: ⚠️ Report: Inter have not ruled out bringing Donnarumma transfer forward to January | ⚠️ TMW: Inter still plan Çalhanoğlu renewal despite 50-day injury lay-off"
       }
     },
     {
@@ -2639,24 +2549,24 @@
       "day": "الأربعاء",
       "time": "23:15",
       "kickoffISO": "2027-01-06T20:15:00Z",
-      "prob": 37,
+      "prob": 38,
       "probs": {
-        "home": 36,
+        "home": 35,
         "draw": 27,
-        "away": 37
+        "away": 38
       },
       "homeTeam": "Leeds United FC",
       "awayTeam": "Manchester City FC",
       "xg": {
-        "home": 1.3,
-        "away": 1.33
+        "home": 1.24,
+        "away": 1.29
       },
       "confidence": "high",
       "analysis": {
         "form": "Leeds United FC: المركز 5 من 20، 30 نقطة في 18 مباراة، آخر 5 مباريات: فوز · خسارة · فوز · تعادل · فوز. Manchester City FC: المركز 2 من 20، 35 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · فوز · فوز · تعادل · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Leeds United FC 1.3 – 1.3 Manchester City FC. احتمال فوز Leeds United FC 36% · تعادل 27% · فوز Manchester City FC 37%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Leeds United FC 1.2 – 1.3 Manchester City FC. احتمال فوز Leeds United FC 35% · تعادل 27% · فوز Manchester City FC 38%.",
+        "news": "Leeds United FC: ⚠️ Team News: Leeds United vs. Everton injury, suspension list, predicted XIs | ⚠️ Leeds United & Everton injury news with 3 out as key men return amid Noah Okafor ‘question mark’ | ⚠️ Leeds United vs Everton Preview, prediction, injury news & lineups | Premier League 2026-27\nManchester City FC: ⚠️ Tottenham get huge double injury boost for Man City after Roberto De Zerbi update | ⚠️ Man City Injury Update: Mateo Kovacic Remains Out Ahead of Tottenham Visit | ⚠️ Man City draw 0-0 at Everton to miss chance of cutting Arsenal lead to 1 point"
       }
     },
     {
@@ -2729,24 +2639,24 @@
       "day": "الخميس",
       "time": "19:30",
       "kickoffISO": "2027-01-07T16:30:00.000Z",
-      "prob": 80,
+      "prob": 75,
       "probs": {
-        "home": 7,
-        "draw": 13,
-        "away": 80
+        "home": 9,
+        "draw": 16,
+        "away": 75
       },
       "homeTeam": "Al Fateh",
       "awayTeam": "Al Nassr",
       "xg": {
-        "home": 0.73,
-        "away": 2.78
+        "home": 0.77,
+        "away": 2.5
       },
       "confidence": "high",
       "analysis": {
         "form": "Al Fateh: المركز 17 من 18، 9 نقاط في 16 مباراة. Al Nassr: المركز 2 من 18، 40 نقطة في 16 مباراة.",
         "side": "Al Fateh على أرضه: سجّل 6 واستقبل 15 في 8 مباريات. Al Nassr خارج أرضه: سجّل 18 واستقبل 11 في 8 مباريات.",
-        "goals": "الأهداف المتوقعة: Al Fateh 0.7 – 2.8 Al Nassr. احتمال فوز Al Fateh 7% · تعادل 13% · فوز Al Nassr 80%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Al Fateh 0.8 – 2.5 Al Nassr. احتمال فوز Al Fateh 9% · تعادل 16% · فوز Al Nassr 75%.",
+        "news": "Al Nassr: ⚠️ Al Nassr FC name only 7 foreign players for Al Hilal derby as 3 miss out injured | ⚠️ Al Nassr FC vs Al Hilal Kick-off Time, TV Channel, Form, H2H & Injuries | Saudi Pro League | ⚠️ Al Nassr vs Al Hilal Preview, prediction, injury news & lineups | Saudi Pro League 2026-27"
       }
     },
     {
@@ -2759,24 +2669,24 @@
       "day": "الخميس",
       "time": "20:30",
       "kickoffISO": "2027-01-07T17:30:00Z",
-      "prob": 51,
+      "prob": 54,
       "probs": {
-        "home": 51,
-        "draw": 22,
-        "away": 27
+        "home": 54,
+        "draw": 21,
+        "away": 25
       },
       "homeTeam": "US Sassuolo Calcio",
       "awayTeam": "Udinese Calcio",
       "xg": {
-        "home": 1.99,
-        "away": 1.4
+        "home": 2.05,
+        "away": 1.33
       },
       "confidence": "high",
       "analysis": {
         "form": "US Sassuolo Calcio: المركز 15 من 20، 15 نقطة في 16 مباراة، آخر 5 مباريات: فوز · فوز · خسارة · تعادل · خسارة. Udinese Calcio: المركز 18 من 20، 12 نقطة في 16 مباراة، آخر 5 مباريات: فوز · خسارة · خسارة · فوز · تعادل.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: US Sassuolo Calcio 2.0 – 1.4 Udinese Calcio. احتمال فوز US Sassuolo Calcio 51% · تعادل 22% · فوز Udinese Calcio 27%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: US Sassuolo Calcio 2.0 – 1.3 Udinese Calcio. احتمال فوز US Sassuolo Calcio 54% · تعادل 21% · فوز Udinese Calcio 25%.",
+        "news": "Udinese Calcio: ⚠️ Udinese eye Nzola as first of four Zanetti signings after Davis injury blow | ⚠️ Sports: Roma's match at Udinese suspended after Ndicka colla"
       }
     },
     {
@@ -2789,24 +2699,24 @@
       "day": "الخميس",
       "time": "22:45",
       "kickoffISO": "2027-01-07T19:45:00Z",
-      "prob": 66,
+      "prob": 65,
       "probs": {
-        "home": 66,
+        "home": 65,
         "draw": 21,
-        "away": 13
+        "away": 14
       },
       "homeTeam": "SSC Napoli",
       "awayTeam": "Cagliari Calcio",
       "xg": {
-        "home": 1.89,
-        "away": 0.69
+        "home": 1.84,
+        "away": 0.7
       },
       "confidence": "high",
       "analysis": {
         "form": "SSC Napoli: المركز 10 من 20، 21 نقطة في 16 مباراة، آخر 5 مباريات: تعادل · تعادل · خسارة · تعادل · فوز. Cagliari Calcio: المركز 13 من 20، 17 نقطة في 16 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · خسارة · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: SSC Napoli 1.9 – 0.7 Cagliari Calcio. احتمال فوز SSC Napoli 66% · تعادل 21% · فوز Cagliari Calcio 13%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: SSC Napoli 1.8 – 0.7 Cagliari Calcio. احتمال فوز SSC Napoli 65% · تعادل 21% · فوز Cagliari Calcio 14%.",
+        "news": "SSC Napoli: ⚠️ Napoli injury news: Buongiorno close to long-awaited return"
       }
     },
     {
@@ -2822,21 +2732,21 @@
       "prob": 45,
       "probs": {
         "home": 45,
-        "draw": 22,
-        "away": 33
+        "draw": 23,
+        "away": 32
       },
       "homeTeam": "Manchester United FC",
       "awayTeam": "Newcastle United FC",
       "xg": {
-        "home": 1.84,
-        "away": 1.54
+        "home": 1.76,
+        "away": 1.47
       },
       "confidence": "high",
       "analysis": {
         "form": "Manchester United FC: المركز 15 من 20، 17 نقطة في 18 مباراة، آخر 5 مباريات: فوز · فوز · خسارة · خسارة · فوز. Newcastle United FC: المركز 9 من 20، 26 نقطة في 18 مباراة، آخر 5 مباريات: تعادل · خسارة · فوز · فوز · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Manchester United FC 1.8 – 1.5 Newcastle United FC. احتمال فوز Manchester United FC 45% · تعادل 22% · فوز Newcastle United FC 33%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Manchester United FC 1.8 – 1.5 Newcastle United FC. احتمال فوز Manchester United FC 45% · تعادل 23% · فوز Newcastle United FC 32%.",
+        "news": "Manchester United FC: ⚠️ Man United team news, injury updates vs. Sunderland | ⚠️ Amad Diallo's chances of leaving Man United have increased following long-term injury to Real Madrid attacker | ⚠️ Regis Le Bris Explains Why Sunderland Trio Missed Man United In Worrying Injury Update\nNewcastle United FC: ⚠️ Chelsea XI vs Newcastle: Confirmed team news, predicted lineup and injury latest for Premier League | ⚠️ Newcastle confirm fourth suspended player this season, three more one booking away from ban | ⚠️ Newcastle Injury Update: Malick Thiaw Returns but Tino Livramento Remains Sidelined Before Chelsea Trip"
       }
     },
     {
@@ -2849,24 +2759,24 @@
       "day": "الجمعة",
       "time": "16:35",
       "kickoffISO": "2027-01-08T13:35:00.000Z",
-      "prob": 84,
+      "prob": 80,
       "probs": {
-        "home": 6,
-        "draw": 10,
-        "away": 84
+        "home": 7,
+        "draw": 13,
+        "away": 80
       },
       "homeTeam": "Al Faisaly",
       "awayTeam": "Al Hilal",
       "xg": {
-        "home": 0.7,
-        "away": 3.04
+        "home": 0.73,
+        "away": 2.81
       },
       "confidence": "high",
       "analysis": {
         "form": "Al Faisaly: المركز 14 من 18، 14 نقطة في 16 مباراة. Al Hilal: المركز 1 من 18، 43 نقطة في 16 مباراة.",
         "side": "Al Faisaly على أرضه: سجّل 11 واستقبل 14 في 8 مباريات. Al Hilal خارج أرضه: سجّل 28 واستقبل 6 في 8 مباريات.",
-        "goals": "الأهداف المتوقعة: Al Faisaly 0.7 – 3.0 Al Hilal. احتمال فوز Al Faisaly 6% · تعادل 10% · فوز Al Hilal 84%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Al Faisaly 0.7 – 2.8 Al Hilal. احتمال فوز Al Faisaly 7% · تعادل 13% · فوز Al Hilal 80%.",
+        "news": "Al Hilal: ⚠️ Al Nassr FC name only 7 foreign players for Al Hilal derby as 3 miss out injured | ⚠️ Al Nassr FC vs Al Hilal Kick-off Time, TV Channel, Form, H2H & Injuries | Saudi Pro League | ⚠️ Al Nassr vs Al Hilal Preview, prediction, injury news & lineups | Saudi Pro League 2026-27"
       }
     },
     {
@@ -2969,24 +2879,24 @@
       "day": "الجمعة",
       "time": "22:30",
       "kickoffISO": "2027-01-08T19:30:00Z",
-      "prob": 71,
+      "prob": 72,
       "probs": {
-        "home": 71,
+        "home": 72,
         "draw": 17,
-        "away": 12
+        "away": 11
       },
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "1. FSV Mainz 05",
       "xg": {
-        "home": 2.4,
-        "away": 0.89
+        "home": 2.43,
+        "away": 0.86
       },
       "confidence": "high",
       "analysis": {
         "form": "Borussia Dortmund: المركز 3 من 18، 30 نقطة في 14 مباراة، آخر 5 مباريات: خسارة · فوز · فوز · خسارة · فوز. 1. FSV Mainz 05: المركز 12 من 18، 17 نقطة في 14 مباراة، آخر 5 مباريات: تعادل · خسارة · فوز · فوز · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Borussia Dortmund 2.4 – 0.9 1. FSV Mainz 05. احتمال فوز Borussia Dortmund 71% · تعادل 17% · فوز 1. FSV Mainz 05 12%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Borussia Dortmund 2.4 – 0.9 1. FSV Mainz 05. احتمال فوز Borussia Dortmund 72% · تعادل 17% · فوز 1. FSV Mainz 05 11%.",
+        "news": "1. FSV Mainz 05: ⚠️ Mainz confirm Benedict Hollerbach is out for the season after second Achilles injury"
       }
     },
     {
@@ -2999,24 +2909,24 @@
       "day": "الجمعة",
       "time": "23:00",
       "kickoffISO": "2027-01-08T20:00:00Z",
-      "prob": 49,
+      "prob": 51,
       "probs": {
-        "home": 49,
+        "home": 51,
         "draw": 29,
-        "away": 22
+        "away": 20
       },
       "homeTeam": "Elche CF",
       "awayTeam": "Getafe CF",
       "xg": {
-        "home": 1.26,
-        "away": 0.73
+        "home": 1.29,
+        "away": 0.71
       },
       "confidence": "high",
       "analysis": {
         "form": "Elche CF: المركز 19 من 20، 12 نقطة في 17 مباراة، آخر 5 مباريات: خسارة · تعادل · خسارة · خسارة · تعادل. Getafe CF: المركز 16 من 20، 16 نقطة في 17 مباراة، آخر 5 مباريات: فوز · خسارة · خسارة · تعادل · خسارة.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
-        "goals": "الأهداف المتوقعة: Elche CF 1.3 – 0.7 Getafe CF. احتمال فوز Elche CF 49% · تعادل 29% · فوز Getafe CF 22%.",
-        "news": null
+        "goals": "الأهداف المتوقعة: Elche CF 1.3 – 0.7 Getafe CF. احتمال فوز Elche CF 51% · تعادل 29% · فوز Getafe CF 20%.",
+        "news": "Getafe CF: ⚠️ Will Thibaut Courtois Play Against Getafe? Real Madrid Confirm Belgian Goalkeeper's Injury"
       }
     },
     {
@@ -3043,7 +2953,7 @@
       },
       "confidence": "medium",
       "analysis": {
-        "form": "Atlante: 0 نقاط في 0 مباريات. Querétaro: 0 نقاط في 0 مباريات.",
+        "form": "Atlante: المركز 1 من 18، 0 نقاط في 0 مباريات. Querétaro: المركز 14 من 18، 0 نقاط في 0 مباريات.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
         "goals": "الأهداف المتوقعة: Atlante 1.4 – 1.0 Querétaro. احتمال فوز Atlante 46% · تعادل 27% · فوز Querétaro 27%. (يُدمج مستوى الفريقين الموسم الماضي مع نتائج هذا الموسم لأن العيّنة ما زالت صغيرة.)",
         "news": null
@@ -3073,7 +2983,7 @@
       },
       "confidence": "medium",
       "analysis": {
-        "form": "Atlas: 0 نقاط في 0 مباريات. León: 0 نقاط في 0 مباريات.",
+        "form": "Atlas: المركز 2 من 18، 0 نقاط في 0 مباريات. León: المركز 8 من 18، 0 نقاط في 0 مباريات.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
         "goals": "الأهداف المتوقعة: Atlas 1.6 – 0.9 León. احتمال فوز Atlas 55% · تعادل 24% · فوز León 21%. (يُدمج مستوى الفريقين الموسم الماضي مع نتائج هذا الموسم لأن العيّنة ما زالت صغيرة.)",
         "news": null
@@ -3103,7 +3013,7 @@
       },
       "confidence": "medium",
       "analysis": {
-        "form": "FC Juárez: 0 نقاط في 0 مباريات. Cruz Azul: 0 نقاط في 0 مباريات.",
+        "form": "FC Juárez: المركز 7 من 18، 0 نقاط في 0 مباريات. Cruz Azul: المركز 5 من 18، 0 نقاط في 0 مباريات.",
         "side": "لا تتوفر بيانات الأداء كمضيف/كضيف بعد.",
         "goals": "الأهداف المتوقعة: FC Juárez 1.3 – 1.5 Cruz Azul. احتمال فوز FC Juárez 33% · تعادل 25% · فوز Cruz Azul 42%. (يُدمج مستوى الفريقين الموسم الماضي مع نتائج هذا الموسم لأن العيّنة ما زالت صغيرة.)",
         "news": null
